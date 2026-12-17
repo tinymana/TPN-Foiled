@@ -1,0 +1,35 @@
+kind: listening
+title: The Government Is Listening
+basis: ours
+memory: They stopped talking for a whole minute and wrote notes instead. The ceiling did not respond.
+gag: crew, coffee
+
+LENNY (plain; look=cam): So what I'm saying is, the real question about soup...
+* redlight on
+* sfx hum
+* beat 1.6
+LENNY (whisper; look=up; act=startle): Hank.
+HANK (whisper; look=up): I see it.
+* beat 2.2
+NOTE LENNY: THEY'RE LISTENING
+* beat 0.6
+NOTE HANK: To what? You hadn't got to the point.
+NOTE LENNY: ACT NATURAL
+* beat 2.6
+LENNY (warm; look=up): My, what a normal evening.
+HANK (dry; look=up): Yes. I love paying taxes.
+* beat 1.4
+NOTE LENNY: TOO MUCH
+NOTE HANK: You told me to act natural. That is my natural.
+NOTE LENNY: IS IT STILL ON?
+* beat 1.6
+NOTE HANK: The light is for the toaster, Lenny.
+NOTE LENNY: WHO PUT A LIGHT ON THE TOASTER
+* beat 2.0
+NOTE HANK: ...
+* sfx ding
+* redlight off
+* beat 1.0
+LENNY (excited; look=partner): They're gone!
+HANK (plain; look=partner): The toast is done.
+LENNY (whisper; look=cam; act=camlean): That's what they call it.

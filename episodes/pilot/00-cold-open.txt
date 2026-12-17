@@ -1,0 +1,17 @@
+kind: cold_open
+title: The Himalayas
+basis: ours
+
+LENNY (plain; look=partner): Hank, are you absolutely sure you're not a Yeti?
+HANK (tired; look=notes): Nope. Sorry. My grandad was Greek. That's where the hair comes from.
+LENNY (plain; look=partner; act=lean): And the tusks?
+HANK (dry; look=notes): Mother's side.
+* beat 1.0
+LENNY (whisper; look=partner): Why were you born in the Himalayas?
+HANK (tired; look=partner): My parents were on vacation.
+LENNY (alarm; look=partner): For seventeen years?
+* beat 0.8
+HANK (dry; look=cam): They liked it.
+* beat 1.2
+LENNY (whisper; look=cam; act=camlean): He was conceived above the snow line.
+HANK (firm; look=partner): Are we recording?

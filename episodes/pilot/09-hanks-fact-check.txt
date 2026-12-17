@@ -1,0 +1,50 @@
+kind: fact_check
+title: Hank's Fact Check
+basis: mixed
+memory: Hank checked seven of Lenny's claims and lost to four of them.
+gag: watches, employment, squirrels
+disagreement: Whether a correction counts if it makes things worse.
+
+@memo list art=list stamp=ours title="HANK'S LIST" body="Claims made tonight: 41|Claims I can live with: 3|||Number of watches I own: n/a"
+@photo medal art=pigeon stamp=record title="G.I. Joe" cap="US Army pigeon. Dickin Medal, 1946. Lived to 18." src="PDSA|https://www.pdsa.org.uk/get-involved/dm75/the-relentless/gi-joe"
+@photo shoe art=moon stamp=record title="A supermoon" cap="Full moon, near its closest point to Earth" src="NASA|https://science.nasa.gov/moon/supermoons/"
+@photo watch art=watch stamp=ours title="Watch, 1 of 47" cap="Identical. All of them. Same time."
+
+HANK (proud; look=cam; act=glasses; show=list): Good evening. This is Hank's Fact Check. It's the part of the show I was promised when I took the job.
+LENNY (plain; look=partner): He has a little jingle for it.
+HANK (firm; look=partner): I do not have a jingle.
+LENNY (whisper; look=cam): He hums it.
+HANK (firm; look=notes; act=write): Claim one. Lenny said pigeons are unpaid. Correction. Pigeon G.I. Joe was looked after by the United States Army, and lived to the age of eighteen.
+LENNY (alarm; look=partner; show=medal): They paid him in years?
+HANK (tired): They paid him in corn.
+LENNY (firm; look=cam): Eighteen years of corn! That's a pension! Folks, the pigeons have a union!
+HANK (alarm; look=partner): That is not what I said.
+LENNY (proud): That's what it adds up to.
+* beat 0.7
+HANK (firm; look=notes): Claim two. Lenny said the moon gets bigger at the weekend.
+LENNY (plain): It does.
+HANK (plain; look=screen; show=shoe): The moon's path isn't a perfect circle. Sometimes it's a bit closer. A full moon then can look a little bigger and brighter. It has nothing to do with the weekend.
+LENNY (whisper; look=partner; act=lean): So you admit it's moving.
+HANK (tired; look=partner): Everyone admits it's moving.
+LENNY (whisper; look=cam; act=camlean): It goes all the way to the top.
+HANK (dry): It's the moon. It is the top.
+* beat 0.9
+LENNY (excited; look=partner): This is good! Do another one!
+HANK (firm; look=notes): Claim three. Lenny said, and I quote, that Hank has never been tested.
+LENNY (firm): Did you get tested?
+HANK (sheepish; look=notes; act=turn): I've withdrawn claim three.
+* beat 1.0
+HANK (firm; look=cam): Claim four. Lenny told the audience I own forty-seven identical watches.
+LENNY (plain; look=partner): I never said that.
+* beat 1.4
+HANK (alarm; look=partner): You didn't?
+LENNY (whisper; look=partner; act=lean; show=watch): Hank. Why do you own forty-seven identical watches?
+HANK (firm; look=cam; act=startle): That concludes the fact check.
+LENNY (alarm; look=partner): Forty-seven! That's one for every... what is there forty-seven of, Hank?
+HANK (firm; look=notes): There's nothing there's forty-seven of.
+LENNY (whisper; look=cam): What happens if they don't all match?
+* beat 1.2
+HANK (dry; look=cam; hide): They all match.
+* sfx ticks
+LENNY (whisper; look=under): I can hear them, Hank.
+HANK (tired; look=cam): We have letters.

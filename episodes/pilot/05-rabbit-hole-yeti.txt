@@ -1,0 +1,113 @@
+kind: rabbit_hole
+title: The Yeti
+topic: yeti
+basis: mixed
+memory: Hank spent eight minutes debunking photographs of Hank.
+memory: In 1959 the US embassy in Kathmandu sent home the rules for yeti hunting. You may not shoot a yeti except in self-defense.
+gag: yeti, gary, phone, watches
+disagreement: Whether the figure in the snow is a bear, a smudge, or Hank.
+
+@photo print art=footprint stamp=claim title="Large print, 1951" cap="Photographed near Everest. About 20,000 feet up." src="Wikipedia: Yeti|https://en.wikipedia.org/wiki/Yeti"
+@memo memo art=letter stamp=record title="AMERICAN EMBASSY, KATHMANDU" date="November 30, 1959" body="Subject: rules for expeditions|searching for the YETI||1. Permit: 5,000 rupees.|2. Take its photo, or take it alive.|Don't kill it, except in self-defense.|3. Photos, and any yeti, go to the|Government. Tell it before the press." foot="Our summary of the real document" src="National Archives, ID 24194175|https://prologue.blogs.archives.gov/2017/09/28/on-exhibit-the-yeti-memo/"
+@photo snow art=yeti_far stamp=ours title="Exhibit H" cap="Unknown figure. Corduroy jacket."
+@photo glasses art=yeti_glasses stamp=ours title="Exhibit I" cap="Unknown figure, prescription glasses"
+@photo desk art=yeti_desk stamp=ours title="Exhibit J" cap="Unknown figure, filing taxes"
+@chart dna art=bear stamp=record title="The yeti samples, 2017" cap="Himalayan brown bear. Tibetan blue bear. Black bear. One dog." src="Wikipedia: Yeti|https://en.wikipedia.org/wiki/Yeti"
+@photo army art=footprint stamp=claim title="Prints near Makalu, 2019" cap="Reported size: 32 by 15 inches" src="Wikipedia: Yeti|https://en.wikipedia.org/wiki/Yeti"
+
+* sfx sting
+LENNY (whisper; look=cam; act=camlean): Tonight, we go down The Rabbit Hole. High in the Himalayas. Where the air is thin, and the evidence is thinner.
+HANK (tired; look=cam): I'd like to say at the top that there's no such thing as a Yeti.
+* beat 1.0
+LENNY (plain; look=partner): I'm going to look at you for a moment, Hank.
+* beat 1.8
+HANK (dry; look=cam): Please continue.
+LENNY (excited; look=cam): The Yeti! The Wild Man of the Snows! The Abominable Snowman!
+HANK (firm; look=partner; act=glasses): I can help with that one. Abominable was a translation mistake.
+LENNY (alarm): A mistake by who?
+HANK (plain; look=notes; act=write): A newspaper man called Henry Newman. In 1921 he interviewed porters coming back from an Everest expedition. They used a Sherpa name that meant something like man-bear snowman.
+LENNY (whisper; look=partner): Man. Bear. Snowman.
+HANK (plain; look=cam): He thought one of the words meant filthy. Then he changed filthy to abominable, perhaps because it sounded better.
+LENNY (firm; look=partner): So for over a hundred years, the whole world has been calling this creature abominable, because of a typo.
+HANK (firm; look=partner; act=lean): And do you know how that feels?
+* beat 1.6
+LENNY (whisper; look=partner): How does it feel, Hank?
+HANK (sheepish; look=notes): For the creature. Hypothetically.
+* beat 0.9
+LENNY (excited; look=screen; show=print): Exhibit one! 1951! A climber named Eric Shipton photographs an enormous footprint, about twenty thousand feet up, on the way to Everest!
+HANK (plain; look=screen): That photograph is real. He took it. What made the print is the part nobody can prove.
+LENNY (firm; look=partner): It's got a giant toe!
+HANK (dry; look=cam): Snow melts. Prints spread. A small foot in the morning is a big foot by lunch.
+LENNY (whisper; look=under; act=lean): What size shoe do you wear?
+HANK (firm; look=partner): I have them made.
+* beat 1.1
+LENNY (excited; look=cam): And then, the government got involved!
+HANK (plain; look=screen; show=memo; act=glasses): This one, I will give you. This one is real. It's in the National Archives.
+LENNY (alarm; look=screen): Read it, Hank. Read it to the people.
+HANK (plain; look=screen): November 30th, 1959. The American embassy in Kathmandu writes home to Washington, to pass along Nepal's rules for hunting the Yeti.
+LENNY (excited; look=cam): They had rules! You don't write rules for a thing that isn't there!
+HANK (dry; look=partner): You wrote eleven rules for the ghost in the microwave.
+LENNY (firm): And there has not been one incident.
+HANK (plain; look=screen): Rule one. You need a permit. Five thousand rupees.
+LENNY (firm): Reasonable.
+HANK (firm; look=screen): Rule two. You may take its photograph, or you may take it alive. But you may not kill it. Except in self-defense.
+LENNY (warm; look=partner): That must be a comfort.
+HANK (sheepish; look=notes): It's a good rule. It's just a good rule for anybody.
+HANK (plain; look=screen): Rule three. Any photographs, and any actual Yeti, go straight to the government. And you check with them before you talk to the newspapers.
+LENNY (whisper; look=cam; act=camlean): A cover-up. With a filing fee.
+HANK (firm; look=partner; act=gesture): It was diplomacy! The Archives says so. The embassy was new. It was a way of showing respect for Nepal's laws.
+LENNY (plain; look=partner): So the official position of the United States, in writing, was: if you meet one, be nice.
+* beat 0.9
+HANK (warm; look=cam): I've always thought that was decent of them.
+* phone ring 4
+LENNY (alarm; look=phone; act=startle; hide): Don't answer it!
+HANK (tired; look=phone): It's a telephone, Lenny.
+* phone pickup
+HANK (plain; look=phone): Hello?
+* beat 1.6
+HANK (dry; look=cam): Nobody there.
+LENNY (whisper): There was nobody there last time, too. It's the same nobody.
+* phone hangup
+LENNY (excited; look=cam): And now! The new photographs! These came from my classified source!
+HANK (tired): Gary.
+LENNY (alarm; look=partner): Stop saying his name near the lamp!
+LENNY (proud; look=screen; show=snow; act=point): Exhibit H. An unknown figure, crossing a ridge, at dawn.
+HANK (plain; look=screen; act=lean): That's a bear.
+LENNY (plain; look=partner): It's wearing corduroy.
+HANK (firm; look=partner): A lot of bears look like they're wearing corduroy. It's the light.
+LENNY (excited; show=glasses): Exhibit I! The same figure. Now with glasses.
+HANK (firm; look=screen): Snow goggles.
+LENNY (firm): They're prescription.
+HANK (dry; look=cam): Then it's a near-sighted climber in a large coat, and we should respect his privacy.
+LENNY (excited; show=desk): Exhibit J! The creature, at a small desk, doing what appears to be its taxes!
+* beat 1.3
+HANK (sheepish; look=notes; act=turn): I'd want to see the negative.
+LENNY (whisper; look=partner; act=lean): Hank. That's your lamp.
+HANK (firm; look=partner; act=gesture): It's a very common lamp! Millions of people own that lamp! You cannot build a monster out of a lamp!
+LENNY (plain; look=cam): He's never raised his voice before. Write that down.
+HANK (tired; look=notes; act=write): I am writing it down.
+* beat 0.8
+HANK (firm; look=cam; show=dna): Let me finish this with science. In 2017, researchers tested the famous relics. The hair, the bones, the so-called Yeti bits. They ran the DNA.
+LENNY (alarm; look=partner): And?
+HANK (plain; look=screen): Bears. A Himalayan brown bear. A Tibetan blue bear. A black bear. And one dog.
+LENNY (firm; look=partner): So the Yeti... is three bears and a dog. In one coat.
+HANK (tired): No.
+LENNY (excited; look=cam): That's how they reach the desk!
+HANK (tired; act=facepalm): There is no desk.
+LENNY (firm; look=partner; show=army): Then explain 2019! A mountaineering team from the Indian Army reports footprints near Makalu. Thirty-two inches long!
+HANK (dry; look=cam): Also believed to be a bear. The bears are doing all of this. Nobody ever asks about the bears.
+LENNY (whisper; look=partner): Did they test you, Hank?
+HANK (plain; look=partner): Nobody has tested me.
+LENNY (whisper): Would you like to be tested?
+* beat 1.8
+HANK (firm; look=cam; hide): I'd like to move to conclusions.
+LENNY (proud; look=cam): My conclusion. The Yeti is real. He is shy. He has good penmanship, and he is closer than you think.
+HANK (firm; look=cam): My conclusion. No body. No bones. No DNA. Not one clear photograph in a hundred years. There is no such thing as a Yeti.
+LENNY (warm; look=partner): But if there was.
+HANK (plain; look=notes): If there was.
+LENNY (warm): What would you want to tell him?
+* beat 1.4
+HANK (warm; look=cam): I'd tell him the calling-you-abominable thing was a mistake. A fella got one word wrong. It was never about you.
+* beat 1.4
+LENNY (warm; look=partner): Your beard's wet, Hank.
+HANK (tired; look=up): It's the pipes.

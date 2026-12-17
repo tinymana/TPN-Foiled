@@ -1,0 +1,38 @@
+kind: foil_report
+title: The Foil Report
+basis: ours
+memory: Elevators have feelings about the thirteenth floor.
+memory: Geese are running a toll booth. Lenny paid in bread.
+gag: gary, executives
+
+@photo geese art=goose stamp=ours title="The path by the lake" cap="Two geese. One booth. No change given."
+@photo umbrella art=umbrella stamp=ours title="Umbrella" cap="Left on a bus. Like all of them."
+@photo lift art=lift stamp=ours title="Elevator" cap="It knows there's a 13. It was told to say 14."
+@photo pen art=pen stamp=ours title="Pen" cap="Borrowed, 2009. At large."
+
+LENNY (proud; look=cam): This is The Foil Report. If you heard it somewhere else, tell us where, because that's a leak.
+HANK (dry; look=cam): Every story tonight is invented. That's what the stamp means. I had the stamp made.
+LENNY (excited; look=screen; show=lift): Our top story. Elevators! In a lot of tall buildings the buttons go from twelve to fourteen.
+HANK (plain; look=partner): Some do. People are superstitious.
+LENNY (whisper; look=cam; act=camlean): Think about what that does to the elevator. Every day, it stops at thirteen. And it has to open its doors, and say fourteen.
+* beat 1.0
+HANK (plain; look=notes): I'd never thought about it from the elevator's side.
+LENNY (firm; look=partner): That noise they make isn't a ding, Hank. It's a cry for help.
+LENNY (excited; look=cam; show=geese): Transport! Geese have opened a toll booth, on the path by the lake.
+HANK (tired; look=partner): They were just standing there.
+LENNY (firm; look=partner): Did you get past?
+* beat 1.0
+HANK (sheepish; look=notes): I went around.
+LENNY (proud; look=cam): I paid them in bread. They let me through, and then they followed me, for a tip.
+HANK (dry; look=cam): Consumer news.
+LENNY (excited; show=umbrella): Umbrellas! Nobody has ever thrown one away. Nobody has ever kept one. So where are they?
+HANK (firm; look=partner): On buses. In cafes.
+LENNY (whisper; look=cam): Waiting for rain.
+* beat 0.8
+LENNY (firm; look=screen; show=pen): And finally, crime. A pen, borrowed in 2009, has not been returned.
+HANK (firm; look=partner; act=lean): That's my pen.
+LENNY (alarm; look=partner; act=startle): How do you know it's your pen?
+HANK (dry; look=partner): You're holding it.
+* beat 1.2
+LENNY (whisper; look=cam; act=camlean): That's The Foil Report. Good night, from an undisclosed pen.
+HANK (tired; look=cam; hide): Give me the pen.

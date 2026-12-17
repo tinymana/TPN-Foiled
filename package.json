@@ -1,0 +1,25 @@
+{
+  "name": "tpn-foiled",
+  "private": true,
+  "type": "module",
+  "description": "FOILED! Two felt puppets, one bunker, no credentials. A 24/7 conspiracy comedy on The Puppet Network.",
+  "scripts": {
+    "build": "npx esbuild studio/src/main.js --bundle --minify --format=esm --target=es2022 --outfile=studio/app.js && python3 tools/manifest.py",
+    "models": "node tools/pack_models.mjs",
+    "test": "python3 -m unittest discover -s tests",
+    "start": "python3 -m show.server"
+  },
+  "devDependencies": {
+    "@fontsource/barlow-condensed": "^5.2.5",
+    "@fontsource/courier-prime": "^5.2.5",
+    "@fontsource/special-elite": "^5.2.5",
+    "@fontsource/gochi-hand": "^5.2.5",
+    "@fontsource/patrick-hand": "^5.2.5",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.187.0"
+  }
+}

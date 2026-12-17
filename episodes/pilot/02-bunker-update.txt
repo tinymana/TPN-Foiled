@@ -1,0 +1,45 @@
+kind: bunker
+title: Bunker update
+basis: ours
+memory: Lenny found a listening device. It was a smoke detector. It no longer works.
+memory: The evidence board moved four inches in the night.
+gag: board, crew, executives, coffee, door, gary, watches
+
+@sketch board art=board stamp=ours title="Evidence board, 6:00 A.M." cap="Four inches to the left. Nobody has confessed."
+
+LENNY (whisper; look=cam; act=camlean): Good evening, truth seekers. If you can hear this, they haven't found the antenna.
+HANK (dry; look=cam): It's on the roof. It's eleven feet tall. It has a flag on it.
+LENNY (proud; look=cam): I'm Lenny Leek. I've been banned from six neighborhood associations, and I only live in one neighborhood.
+HANK (tired; look=cam): And I'm Hank Doubt. I answered an ad for a bookkeeper.
+LENNY (excited; look=partner): Bunker update! Hank, read them the bunker update.
+HANK (tired; look=notes; act=write): Item one. We still have not found out who keeps moving the evidence board.
+LENNY (alarm; look=board; act=point; show=board): Four inches, Hank! It was four inches to the right when I went to sleep!
+HANK (firm; look=partner): You sleep standing up, holding the board.
+LENNY (firm): To guard it.
+HANK (dry; look=cam; hide): Item two. Lenny discovered a listening device on the ceiling, and removed it with a broom.
+LENNY (proud; act=glance): It was blinking at me.
+HANK (firm; look=partner): It was the smoke detector.
+LENNY (whisper; look=cam; act=camlean): Then why did it scream when I touched it?
+* beat 0.9
+HANK (tired; look=notes): Item three. The network executives have asked us to stop calling them, quote, the suits behind the suits.
+LENNY (whisper; look=up): They know we know.
+HANK (dry): They know because you told them. In a letter. You signed it.
+LENNY (proud): I signed it Gary.
+HANK (firm; look=partner): Who is Gary?
+LENNY (alarm; look=partner; act=startle): Who told you about Gary?
+* beat 1.0
+HANK (tired; look=notes): Item four. My coffee.
+* sfx sting
+* coffee gone
+HANK (plain; look=mug): I had a coffee. It was right here when the camera was on him.
+LENNY (whisper; look=cam): It happens between the cuts.
+HANK (tired; look=cam): It happens between the cuts.
+LENNY (excited; look=partner): And item five is the door!
+* door on
+HANK (firm; look=door): There is no item five.
+LENNY (plain; look=door; act=glance): The door's on the list every night, Hank. Every night you skip it.
+HANK (dry; look=notes; act=turn): It's a supply closet.
+LENNY (whisper; look=partner): Supplying what?
+* beat 1.2
+* door off
+HANK (firm; look=cam): Our first report.

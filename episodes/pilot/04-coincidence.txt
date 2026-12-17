@@ -1,0 +1,32 @@
+kind: coincidence
+title: Coincidence?
+topic: comet
+basis: mixed
+memory: Mark Twain was born the year of a comet and died the year it came back. Hank still says coincidence.
+memory: Hank's lunch and Lenny's lunch were the same lunch.
+
+@photo twain art=author stamp=record title="Mark Twain" cap="Born November 30, 1835. Died April 21, 1910." src="Snopes|https://www.snopes.com/fact-check/mark-twain-halleys-comet/"
+@photo comet art=comet stamp=record title="Halley's Comet" cap="Nearest the sun in 1835, and again in April 1910" src="PBS NewsHour|https://www.pbs.org/newshour/health/mark-twains-weird-but-perfect-ending"
+@photo lunch art=sandwich stamp=ours title="Two sandwiches" cap="Same bread. Same day. Same bite."
+
+LENNY (whisper; look=cam): Two facts. No connection. Or is there? This is Coincidence?
+HANK (dry; look=cam): The question mark is part of the title. I asked.
+LENNY (firm; look=screen; show=twain): Fact one. The writer Mark Twain was born in November, 1835.
+HANK (plain; look=partner): True.
+LENNY (whisper; look=screen; show=comet): Fact two. Two weeks earlier, Halley's Comet had gone around the sun. And it wouldn't be back for about seventy-five years.
+HANK (plain): Also true. It was a comet. It had things to do.
+LENNY (excited; look=cam): So in 1909, Twain says it out loud. He came in with the comet, and he expects to go out with it!
+HANK (plain; look=partner): People say things.
+LENNY (firm; look=partner): April 20th, 1910. The comet swings around the sun again. April 21st, 1910.
+* beat 1.4
+HANK (plain; look=notes): He didn't.
+LENNY (whisper; look=cam; act=camlean): The next day, Hank.
+* beat 1.4
+HANK (firm; look=cam; act=glasses): All right. He was seventy-four, and he had a bad heart. Lots of people were born in 1835. Lots of people died in 1910. Nobody writes down the ones that don't match.
+LENNY (firm; look=partner): He called it, Hank! He put it in the calendar!
+HANK (dry; look=partner): Coincidence.
+LENNY (excited; look=partner; show=lunch): Then explain today! I had an egg sandwich. You had an egg sandwich. Same bread. Same time!
+HANK (firm; look=partner; act=lean): You were eating my egg sandwich.
+* beat 1.2
+LENNY (whisper; look=cam): We may never know.
+HANK (tired; look=cam; hide): We know.

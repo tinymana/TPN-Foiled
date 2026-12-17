@@ -1,0 +1,51 @@
+kind: viewer_evidence
+title: Viewer Evidence
+basis: ours
+memory: A viewer's neighbor mows at night. Lenny believes he is mowing messages for planes.
+memory: A viewer asked if the hosts are puppets. Neither host finished the thought.
+gag: puppets, executives, crew
+
+@memo one art=letter stamp=ours title="PRACTICE LETTER 1" body="Dear Lenny and Hank,|My neighbor mows his lawn at 11 at night.|In stripes. He waves. What does he want?||Signed, Awake in the Suburbs" foot="Written by the show"
+@photo lawn art=lawn stamp=ours title="The lawn" cap="Stripes. Or is it a runway."
+@memo two art=letter stamp=ours title="PRACTICE LETTER 2" body="Guys,|My cat stares at the same corner every|night at 3 A.M. There is nothing there.||Signed, Not Sleeping" foot="Written by the show"
+@photo cat art=cat stamp=ours title="The cat" cap="Looking at something. Won't say."
+@memo three art=letter stamp=ours title="PRACTICE LETTER 3" body="To the hosts,|Are you aware that you are puppets?||Signed, A Concerned Viewer" foot="Written by the show"
+
+LENNY (excited; look=cam): Viewer Evidence! You send it, we believe it!
+HANK (dry; look=cam): You send it, we read it. These are practice letters, until the real mail gets past the door.
+LENNY (whisper; look=partner): Which door?
+HANK (firm): The regular door.
+HANK (plain; look=screen; show=one): Letter one. "My neighbor mows his lawn at eleven at night. In stripes. He waves. What does he want?"
+LENNY (alarm; look=cam; show=lawn): Stripes! You know what you can see from above, at night, if it's in stripes?
+HANK (plain): A lawn.
+LENNY (firm; look=partner): A runway!
+HANK (dry; look=partner): It's forty feet long.
+LENNY (whisper; look=cam; act=camlean): For small visitors.
+* beat 0.9
+HANK (firm; look=cam): He works days. It's cooler at night. He waves because he's friendly.
+LENNY (plain; look=partner): Do your neighbors wave at you?
+* beat 1.2
+HANK (sheepish; look=notes): They take pictures.
+LENNY (warm; look=partner): From far away?
+HANK (tired): From pretty far away.
+* beat 1.0
+LENNY (excited; look=screen; show=two): Letter two! "My cat stares at the same corner every night at three A.M. There is nothing there."
+LENNY (firm; look=cam): I say trust the cat.
+HANK (plain; look=partner): Cats hear higher sounds than people do. It could be a mouse in the wall. It could be the pipes.
+LENNY (whisper; look=partner; show=cat): Or it could be the same nobody who keeps calling us.
+* beat 0.9
+HANK (plain; look=phone): I hadn't considered that.
+LENNY (firm; look=cam): My advice. Put a chair in the corner. Be polite. See if the chair gets warm.
+HANK (firm; look=cam): My advice. Do not do that.
+HANK (plain; look=screen; show=three; act=glasses): Letter three. "To the hosts. Are you aware that you are..."
+* beat 2.0
+LENNY (plain; look=partner): That we are what?
+HANK (plain; look=notes): It's smudged.
+LENNY (firm; look=screen): It's typed, Hank.
+* beat 1.4
+LENNY (whisper; look=under): Have you ever seen your legs?
+HANK (plain; look=under): I've never had a reason to look.
+LENNY (whisper; look=up): Sometimes my arm goes up, and I think, whose idea was that?
+* beat 2.0
+HANK (firm; look=cam; hide): Next segment.
+LENNY (alarm; look=cam): Next segment.

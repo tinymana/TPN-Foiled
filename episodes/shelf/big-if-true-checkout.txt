@@ -1,0 +1,34 @@
+kind: big_if_true
+title: Big If True
+topic: furniture
+basis: ours
+memory: Lenny claims flat-pack furniture ships with one extra screw on purpose. He has 212 of them.
+gag: gary, employment
+
+@photo screw art=screw stamp=ours title="The spare" cap="There is always one"
+@photo shelf art=shelf stamp=ours title="Lenny's shelf" cap="Built 2016. Still listening."
+
+LENNY (excited; look=cam): Big If True! Somebody on the internet said it, and tonight we find out!
+HANK (tired; look=cam): Tonight we find out that somebody on the internet said it.
+LENNY (firm; look=screen; show=screw): The claim. Every piece of flat-pack furniture comes with one extra screw. On purpose.
+HANK (plain; look=partner): That's in case you lose one.
+LENNY (whisper; look=partner): That's what they want you to think you'd think.
+HANK (plain; look=partner): Who told you this?
+LENNY (proud): A man in the comments. His name was a number.
+* beat 0.8
+LENNY (excited; look=cam): If it's true, it's big! Because what does the screw do, Hank?
+HANK (dry): Nothing. It's spare.
+LENNY (firm; look=partner): It sits in a drawer. And every time you open the drawer, you see it. And you think, did I build the shelf wrong?
+* beat 1.2
+HANK (plain; look=cam): I do think that.
+LENNY (whisper; look=cam; act=camlean): Everyone thinks that. A whole planet, looking at its shelves, not quite sure. You can't start a revolution if you're worried about your shelf.
+HANK (firm; look=partner; act=glasses): I'm going to apply some logic. How many of these screws do you have?
+LENNY (proud; look=partner; show=shelf): Two hundred and twelve.
+HANK (alarm; look=partner): How many pieces of furniture do you have?
+* beat 1.4
+LENNY (plain; look=desk): One shelf.
+* beat 1.4
+HANK (firm; look=cam): Big if true. It isn't true. But do not stand near that shelf.
+* sfx creak
+LENNY (whisper; look=up): Hank.
+HANK (tired; look=up; hide): I heard it.

@@ -1,0 +1,50 @@
+kind: ordinary
+title: What They Don't Want You to Know
+topic: toaster
+basis: ours
+memory: Nobody has ever used number 7 on the toaster. Lenny used number 7. The bread is gone.
+gag: gary, executives
+open: Where does the bread go at number 7?
+
+@photo toaster art=toaster stamp=ours title="The suspect" cap="Two slots. One lever. No alibi."
+@chart dial art=dial stamp=ours title="The dial" cap="1 to 7. Nobody has been past 5."
+@photo crumbs art=tray stamp=ours title="The tray" cap="You didn't know there was a tray"
+
+* lights low
+LENNY (whisper; look=cam; act=camlean): It's in your kitchen. It's plugged in. Right now, it's facing you.
+HANK (tired; look=cam): It's the toaster. He's doing the toaster.
+LENNY (firm; look=screen; show=toaster): The toaster! What They Don't Want You to Know!
+HANK (plain; look=partner): Who's they?
+LENNY (whisper; look=partner): Big Bread.
+* beat 0.8
+LENNY (excited; look=screen; show=dial): Look at the dial. One to seven. I ask you, what do the numbers mean?
+HANK (plain; look=partner): Minutes.
+LENNY (proud): Are they? Have you timed it?
+* beat 1.0
+HANK (plain; look=notes): No.
+LENNY (firm; look=cam): Nobody has! You set it to three. You've always set it to three. Who told you three?
+HANK (sheepish; look=partner): My mother.
+LENNY (whisper; look=partner; act=lean): And who told her?
+* beat 1.2
+HANK (firm; look=cam; act=glasses): It's just a timer. Higher number, darker toast.
+LENNY (excited; look=partner): Then who is seven for, Hank? I've been to four. Four is too much. Five is a fire. They built a seven! Somebody out there needs a seven!
+* beat 1.0
+HANK (plain; look=notes; act=write): Bagels.
+LENNY (firm): There's a separate button for bagels.
+* beat 1.4
+HANK (alarm; look=partner): There is a separate button for bagels.
+LENNY (whisper; look=cam; act=camlean): I went to seven, truth seekers. Last night. Alone.
+HANK (plain; look=partner): That's what the smell was.
+LENNY (whisper; look=cam): I put in a slice of bread. I pushed down the lever. And when it came up... there was nothing there.
+* beat 1.6
+HANK (plain; look=partner): Nothing?
+LENNY (whisper): Warm air.
+HANK (firm; look=partner): Did you look in the tray?
+LENNY (plain; look=partner): What tray?
+HANK (plain; look=screen; show=crumbs): There's a tray underneath. It slides out. It catches the crumbs.
+* beat 1.8
+LENNY (alarm; look=cam; act=startle): It's been keeping them?
+HANK (tired; look=cam; act=facepalm): I've made it worse.
+LENNY (firm; look=cam): Unplug everything. Keep the bread where you can see it.
+HANK (dry; look=cam; hide): This segment was not sponsored.
+* lights up

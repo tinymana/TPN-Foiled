@@ -1,0 +1,22 @@
+kind: closing
+title: Closing remarks
+basis: ours
+gag: gary, door, yeti, coffee
+
+LENNY (firm; look=cam): That's our investigation. The moon is under new management, the world is at lunch, and a squirrel died for what he knew.
+HANK (dry; look=cam): The stamps will tell you which of that is real. I'm sorry to say it's the squirrel.
+LENNY (whisper; look=cam; act=camlean): Next time. We find out what's behind the door.
+* door on
+HANK (firm; look=partner): We do not.
+* sfx knock
+* beat 1.6
+LENNY (whisper; look=door): Did the door just knock?
+HANK (plain; look=door): Doors don't knock.
+* beat 1.0
+* coffee back
+HANK (plain; look=mug): My coffee's back.
+LENNY (plain; look=mug): It's full.
+HANK (tired; look=cam): It's not mine.
+* door off
+LENNY (excited; look=cam): Question everything!
+HANK (dry; look=cam): Especially us.

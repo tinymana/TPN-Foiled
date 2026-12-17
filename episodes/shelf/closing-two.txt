@@ -1,0 +1,18 @@
+kind: closing
+title: Closing remarks
+basis: ours
+gag: gary, executives, phone
+
+HANK (dry; look=cam): That's the program. If you learned something, check it.
+LENNY (firm; look=cam): If you didn't learn something, ask who stopped you.
+HANK (tired; look=notes): The network would like me to say that the views on this show are not the views of the network.
+LENNY (whisper; look=partner): Whose views are they, Hank?
+* beat 1.2
+HANK (plain; look=notes): It doesn't say.
+* phone ring 3
+LENNY (whisper; look=phone; act=startle): That'll be Gary.
+HANK (alarm; look=partner): Gary has the number?
+* phone stop
+* beat 1.0
+LENNY (whisper; look=cam; act=camlean): He does now. Question everything.
+HANK (dry; look=cam): Especially us.

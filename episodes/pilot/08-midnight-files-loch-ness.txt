@@ -1,0 +1,45 @@
+kind: midnight
+title: The Midnight Files
+topic: loch_ness
+basis: mixed
+memory: The most famous photo of the Loch Ness Monster was, by one man's confession, a toy submarine.
+gag: yeti, phone
+
+@photo loch art=lochness stamp=claim title="The Surgeon's Photograph, 1934" cap="For sixty years, this was the monster" src="PBS NOVA|https://www.pbs.org/wgbh/nova/lochness/legend3.html?rel=outbound"
+@photo hippo art=hippofoot stamp=record title="The first footprints, 1933" cap="Made with a dried hippo's foot" src="Scientific American|https://www.scientificamerican.com/blog/tetrapod-zoology/photos-of-the-loch-ness-monster-revisited/"
+@photo sub art=submarine stamp=claim title="The confession" cap="A toy submarine, with a neck" src="PBS NOVA|https://www.pbs.org/wgbh/nova/lochness/legend3.html?rel=outbound"
+
+* lights low
+* sfx wind
+LENNY (whisper; look=cam; act=camlean): Midnight. A long black lake, in the north of Scotland. No wind. And then, something comes up.
+HANK (whisper; look=partner): Why are we whispering?
+LENNY (whisper; look=partner): It's The Midnight Files, Hank. It's got a tone.
+HANK (whisper; look=cam): Fine.
+LENNY (whisper; look=cam): 1933. The papers are full of a monster in Loch Ness. So the Daily Mail sends a big-game hunter. His name is Marmaduke Wetherell.
+HANK (whisper; look=partner): That is not a real name.
+LENNY (firm; look=partner): It's the realest part of the story!
+* beat 0.8
+LENNY (whisper; look=screen; show=hippo): And he finds footprints. Enormous footprints, on the shore.
+HANK (plain; look=screen; act=glasses): Which went to the Natural History Museum. And the museum said, these were made with a hippopotamus foot. One foot. Over and over.
+LENNY (alarm; look=partner): There was a hippo hopping around Loch Ness?
+HANK (dry; look=partner): It was a dried foot. It may have been an umbrella stand.
+* beat 1.2
+LENNY (warm; look=cam): Think about that man's hallway.
+LENNY (whisper; look=screen; show=loch): Then, April, 1934. The photograph. A long neck. A little head. Out of the water. And it came from a doctor, so everybody believed it.
+HANK (plain; look=cam): For about sixty years. Then a man called Christian Spurling, near the end of his life, told two researchers how it was done.
+LENNY (whisper; look=partner): How was it done?
+HANK (plain; look=screen; show=sub): He said it was a toy submarine. With a little neck on it.
+* beat 1.6
+LENNY (plain; look=partner): A toy.
+HANK (plain; look=partner): He was Wetherell's stepson. He said the old man wanted his own back on the newspaper, over the hippo foot.
+LENNY (whisper; look=cam): So the most famous monster in the world was somebody being cross about an umbrella stand.
+HANK (dry; look=cam): That's most of history, Lenny.
+* beat 1.2
+LENNY (whisper; look=partner; act=lean): But that only means the photo's a fake. It doesn't mean there's nothing in the lake.
+HANK (plain; look=notes): No. It doesn't prove that.
+LENNY (warm; look=partner): So it could be down there. Reading about itself. Seeing the wrong picture.
+* beat 1.6
+HANK (warm; look=notes): That would be very annoying.
+LENNY (whisper; look=partner): You okay, Hank?
+HANK (firm; look=cam; hide): It's the tone.
+* lights up

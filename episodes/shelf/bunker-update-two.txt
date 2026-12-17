@@ -1,0 +1,28 @@
+kind: bunker
+title: Bunker update
+basis: ours
+memory: Lenny changed the password. He has forgotten it. They are both inside.
+gag: board, executives, gary, employment
+
+LENNY (excited; look=cam): Welcome back to the bunker! We are live, we are underground, and the password has been changed!
+HANK (tired; look=partner): What's the new password?
+LENNY (alarm; look=partner; act=startle): I can't say it on the air!
+HANK (firm; look=partner): Write it down.
+* beat 1.4
+NOTE LENNY: I FORGOT IT
+* beat 1.4
+HANK (dry; look=cam): Bunker update. We live here now.
+LENNY (firm; look=cam): The good news is, if we can't get out, they can't get in.
+HANK (plain; look=partner): That's also the bad news.
+LENNY (excited; look=partner): Any mail from the executives?
+HANK (plain; look=notes; act=write): One memo. They want to know why we spent four hundred dollars on foil.
+LENNY (firm): Did you tell them it was for the roof?
+HANK (dry; look=partner): I told them it was for your hat. They asked how big your head was.
+LENNY (proud; look=cam; act=hat): What did you say?
+HANK (tired; look=cam): I said it's mostly hat.
+* beat 1.0
+LENNY (whisper; look=board; act=glance): Hank. The board's moved again.
+HANK (firm; look=board): It's at an angle now.
+LENNY (whisper; look=cam; act=camlean): It's trying to see something.
+* beat 1.2
+HANK (firm; look=cam): Here's what's coming up.

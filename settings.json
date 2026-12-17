@@ -1,0 +1,11 @@
+{
+  "block_minutes": 30,
+  "buffer_minutes": 45,
+  "writer": "auto",
+  "daily_usd": 2,
+  "new_segments_per_day": 24,
+  "topic_rest_days": 21,
+  "rerun_rest_hours": 10,
+  "captions": false,
+  "shuffle": true
+}

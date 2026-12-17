@@ -1,0 +1,13 @@
+kind: cold_open
+title: Camera two
+basis: ours
+gag: crew, gary
+
+LENNY (whisper; look=partner): Don't look now. Camera two moved.
+HANK (tired; look=notes): It's meant to move. It's a camera.
+LENNY (whisper; look=partner): Who's driving it?
+* beat 1.4
+HANK (plain; look=cam): I've never actually met the crew.
+LENNY (whisper; look=cam; act=camlean): Nobody has.
+* beat 1.4
+HANK (plain; look=partner): Who's been signing for the sandwiches?

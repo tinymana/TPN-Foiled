@@ -1,0 +1,49 @@
+kind: squirrel
+title: The Squirrel Files
+topic: squirrels
+basis: mixed
+memory: In December 1987 a squirrel shut down the Nasdaq. It was reported to be carrying aluminum foil.
+memory: Lenny and Hank agreed on something for the first time. It lasted four seconds.
+gag: squirrels, gary
+open: Who gave the squirrel the foil?
+
+@photo sq art=squirrel stamp=ours title="Subject 12" cap="Eastern grey. Pretended not to see me."
+@photo hole art=acorn stamp=record title="The empty hole" cap="About 13% of burials in a 2008 study were fakes" src="Farmers' Almanac, on a 2008 study by Steele and others|https://www.farmersalmanac.com/why-squirrels-pretend-to-bury-nuts"
+@memo nasdaq art=news stamp=record title="DECEMBER 1987" body="Trumbull, Connecticut.|Squirrel starts a power failure.|Nasdaq quotes stop for 82 minutes." foot="Our summary" src="NPR, quoting The New York Times|https://www.nhpr.org/npr-blogs/2015-07-08/glitches-galore-a-brief-history-of-technical-problems-on-wall-street"
+@photo foil art=foil_squirrel stamp=claim title="Reported to be carrying" cap="One piece of aluminum foil" src="Associated Press, 2013|https://www.ksl.com/article/26546390/a-look-at-other-stock-trading-glitches"
+
+* lights low
+HANK (whisper; look=cam; act=camlean): This is The Squirrel Files.
+LENNY (plain; look=partner): Hank, you've changed your voice.
+HANK (firm; look=partner): This is my regular voice, for serious work.
+HANK (plain; look=screen; show=sq; act=glasses): Subject twelve. Eastern grey. Seen at 6:14 A.M., digging a hole, and filling it in.
+LENNY (warm; look=cam): That's a squirrel burying a nut, Hank.
+HANK (whisper; look=partner; act=lean): There was no nut.
+* beat 1.3
+LENNY (plain; look=partner): Maybe you missed it.
+HANK (firm; look=screen; show=hole; act=gesture): I did not miss it! Scientists watched them do it! In a study in 2008, about thirteen percent of the burials were fakes! They dig the hole. They act out the burying. And they walk away with the nut!
+LENNY (plain; look=partner): Why?
+HANK (whisper; look=cam): Because somebody was watching.
+* beat 1.0
+LENNY (warm; look=partner): This is how I sound, isn't it?
+HANK (firm; look=screen; show=nasdaq): December, 1987. Trumbull, Connecticut. Where the Nasdaq stock exchange keeps its computers. A squirrel gets into the power lines. And the market goes dark for eighty-two minutes.
+LENNY (firm; look=partner): That's a coincidence.
+HANK (alarm; look=partner): You don't believe in coincidences!
+LENNY (plain): I believe in some now.
+HANK (firm; look=cam; act=lean): August, 1994. Same town. Same stock market. Another squirrel. Thirty-four minutes.
+* beat 1.2
+LENNY (whisper; look=partner): Twice?
+HANK (whisper; look=cam): Twice.
+HANK (plain; look=notes; act=write): I've had this file for years, and there's one detail I have never read out on the air. The Associated Press reported that the first squirrel was carrying something.
+LENNY (plain; look=partner): A nut.
+HANK (whisper; look=partner): No, Lenny.
+* beat 1.6
+HANK (whisper; look=screen; show=foil): It was carrying a piece of aluminum foil.
+* sfx sting
+* beat 2.2
+LENNY (whisper; look=cam; act=hat): He was one of us.
+* beat 1.6
+HANK (whisper; look=partner): What did he know?
+* lights up
+LENNY (alarm; look=partner): Do you believe me now?
+HANK (firm; look=notes): No. But I'm buying a lock.

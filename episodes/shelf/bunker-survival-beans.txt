@@ -1,0 +1,40 @@
+kind: survival
+title: Bunker Survival
+topic: beans
+basis: ours
+memory: The bunker has 340 cans of beans and no can opener.
+gag: door, coffee, employment
+
+@photo can art=can stamp=ours title="Beans" cap="340 of these"
+@photo kit art=kit stamp=ours title="Lenny's go bag" cap="Foil. Spare foil. A spoon. Foil."
+
+LENNY (firm; look=cam; act=lean): Bunker Survival! When it all goes down, will you be ready?
+HANK (dry; look=cam): Please do not do anything Lenny does in this segment.
+LENNY (excited; look=screen; show=kit): Step one. The go bag. Foil. Spare foil. A spoon. And one more foil.
+HANK (plain; look=partner): Water?
+* beat 1.0
+LENNY (firm; look=partner): Foil can be a cup.
+HANK (dry): With what in it?
+LENNY (plain; look=desk): I see what you're doing.
+LENNY (excited; look=cam): Step two! Food! We have three hundred and forty cans of beans!
+HANK (plain; look=screen; show=can): That's true. I do the inventory.
+LENNY (proud; look=cam): That's eleven months of beans, for two adults.
+HANK (plain; look=partner; act=glasses): Where's the can opener?
+* beat 1.8
+LENNY (whisper; look=under): Where is the can opener.
+HANK (tired; look=partner): You told me you packed one.
+LENNY (firm; look=partner): I packed a drawing of one. So we could make one.
+* beat 1.0
+HANK (dry; look=cam): Day one, and we've lost.
+LENNY (excited; look=cam): Step three! Blend in with your surroundings! If they come through that door, I become a lamp.
+HANK (plain; look=partner): How?
+LENNY (plain; look=cam; act=freeze): ...
+* beat 2.6
+HANK (plain; look=partner): Lenny.
+* beat 1.2
+HANK (firm; look=cam): I have to admit, that's quite good.
+LENNY (whisper; look=cam): I'm a lamp.
+HANK (dry; look=partner): Lamps don't talk.
+* beat 1.8
+LENNY (proud; look=partner): And that's how they'd have got me.
+HANK (tired; look=cam; hide): Stay safe out there. Buy a can opener.

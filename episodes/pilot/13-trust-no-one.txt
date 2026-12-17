@@ -1,0 +1,45 @@
+kind: trust
+title: Trust No One
+basis: ours
+memory: Lenny has a file on Hank. Hank has a file on Lenny. Hank's has tabs.
+memory: Lenny is the one who moves the evidence board. He does it in his sleep.
+gag: board, watches, yeti, gary
+open: If Lenny moves the board, who moved it back?
+
+@memo hank art=file stamp=ours title="SUBJECT: H. DOUBT" body="Sleeps with the freezer open.|Says ouch when you say abominable.|Owns 47 watches. Is never early.|Shed on my good chair."
+@photo night art=security stamp=ours title="Camera 6, 3:12 A.M." cap="Subject L moves the board. Eyes closed."
+
+* redlight on
+LENNY (whisper; look=cam; act=camlean): Trust No One. Tonight, I investigate the person closest to me.
+HANK (plain; look=partner): Gary?
+LENNY (alarm; look=partner): You, Hank!
+HANK (tired; look=cam): I thought it might be me.
+LENNY (firm; look=screen; show=hank): I've been keeping a file. Subject sleeps with the freezer open.
+HANK (firm; look=partner): It's stuffy down here.
+LENNY (firm; look=screen): Subject flinches at the word abominable.
+* beat 0.9
+HANK (sheepish; look=notes): It's a harsh word.
+LENNY (firm; look=screen): Subject shed on my good chair.
+HANK (plain; look=partner): Everybody sheds.
+LENNY (whisper; look=partner): I made a second chair out of it, Hank.
+* beat 1.3
+HANK (firm; look=partner; act=glasses): Are you finished? Because I've got one as well.
+LENNY (alarm; look=partner; act=startle): You have a file on me?
+HANK (proud; look=cam): Mine has tabs.
+HANK (plain; look=screen; show=night): Camera six, the corridor, twelve minutes past three this morning. Somebody is moving the evidence board.
+LENNY (excited; look=cam): We've got him! Who is it? Zoom in!
+HANK (dry; look=partner): It's you.
+* beat 1.8
+LENNY (plain; look=screen): That's a man in my hat.
+HANK (plain; look=partner): It's you, in your hat. Your eyes are closed. You move it four inches to the left, you salute it, and you go back to bed.
+* beat 1.5
+LENNY (whisper; look=under): I'm compromised.
+HANK (warm; look=partner): You sleepwalk.
+LENNY (alarm; look=cam): I've been inside this whole time!
+HANK (plain; look=partner): There's one thing I can't explain. In the morning, it's always back where it was.
+* beat 1.6
+LENNY (whisper; look=partner): I only move it once?
+HANK (whisper; look=board): You only move it once.
+* sfx creak
+* redlight off
+LENNY (plain; look=cam; hide): Let's not do this segment again.

@@ -1,0 +1,14 @@
+kind: cold_open
+title: The postcard
+basis: ours
+gag: yeti
+
+LENNY (plain; look=partner): You got a postcard, Hank.
+HANK (plain; look=notes): From who?
+LENNY (firm; look=desk): It's a picture of a mountain. On the back it says, come home, your mother's knitted you a cave.
+* beat 1.2
+HANK (firm; look=partner): It says cape.
+LENNY (plain; look=desk): It says cave.
+HANK (dry; look=cam): She has terrible handwriting. It's the mittens.
+* beat 1.0
+LENNY (whisper; look=cam): It's signed with a paw.

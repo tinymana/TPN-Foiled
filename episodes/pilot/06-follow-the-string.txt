@@ -1,0 +1,69 @@
+kind: string
+title: Follow the String
+topic: lunch
+basis: mixed
+memory: Lenny's string proved that nobody is in charge because everybody is at lunch.
+memory: A radio telescope in Australia chased a mystery signal for seventeen years. It was the microwave.
+gag: board, executives
+
+@photo sock art=sock stamp=ours title="One sock" cap="Left. Or right. They won't say."
+@photo hotel art=hotel stamp=ours title="Hotel" cap="Last known address of the sock"
+@photo pigeon art=pigeon stamp=ours title="Pigeon, on duty" cap="Seen on the ledge. Every day. Nine to five."
+@photo medal art=medal stamp=record title="32 pigeons" cap="Given the Dickin Medal for war service, 1943 to 1949" src="PDSA Dickin Medal|https://www.pdsa.org.uk/what-we-do/animal-awards-programme/pdsa-dickin-medal"
+@photo dish art=dish stamp=record title="Parkes, Australia" cap="Strange signals, on and off, for 17 years" src="Sky & Telescope|https://skyandtelescope.org/astronomy-news/microwave-ovens-spark-radio-signals-peryton-05122015/"
+@photo micro art=microwave stamp=record title="The source, 2015" cap="Somebody opened the door before the ding" src="Petroff and others, 2015|https://arxiv.org/pdf/1504.02165"
+@photo moon art=moon stamp=ours title="The moon" cap="New owner. Not answering the phone."
+@photo boss art=suit stamp=ours title="Whoever is in charge" cap="Back in 5 min"
+
+LENNY (excited; look=board; board=): Hank! Hold the end of the string.
+HANK (tired; look=partner): Last time I held the end of the string, I was in it until Thursday.
+LENNY (firm; look=cam): Follow the String! Everything is connected. You only need enough string.
+HANK (dry; look=cam): We spend more on string than on food.
+LENNY (plain; look=board; board=sock): We start small. One sock.
+LENNY (firm; look=partner; board=sock,hotel): The sock goes missing. Where? At a hotel. We proved that, earlier tonight.
+HANK (firm; look=partner): We did not prove that. I stamped it. The stamp said we made it up.
+LENNY (excited; look=board; board=sock,hotel,pigeon): Now. Who is outside the hotel window? On the ledge. Every morning. Looking in.
+* beat 0.8
+HANK (tired): I refuse to say pigeons.
+LENNY (proud; look=partner): He said it, folks.
+LENNY (whisper; look=cam; act=camlean): Pigeons are municipal employees, Hank. They're up before everybody. They work in pairs. They walk around with their hands behind their backs.
+HANK (plain; look=partner): They don't have hands.
+LENNY (firm): Because of where they put them!
+* beat 0.9
+HANK (firm; look=cam; act=glasses): I do have something true to add here, and I already regret it. Pigeons have worked for governments. In the Second World War they carried messages. Thirty-two of them were given the Dickin Medal, for gallantry.
+LENNY (alarm; look=board; board=sock,hotel,pigeon,medal; act=startle): They have medals?
+HANK (plain; look=partner): One was an American pigeon named G.I. Joe. He got his at the Tower of London.
+LENNY (firm; look=cam): So they got a medal. But did they get paid?
+HANK (dry; look=notes): I don't have the pigeons' bank records.
+LENNY (whisper; look=partner): And who does?
+* beat 1.0
+LENNY (excited; look=board; board=sock,hotel,pigeon,medal,moon): That takes us up! To the moon! Under new management!
+HANK (tired; look=partner): How does a medal lead to the moon?
+LENNY (firm; look=partner): They're both round, Hank. Keep up.
+LENNY (excited; look=cam; board=sock,hotel,pigeon,medal,moon,dish): So I asked myself. If the moon had a new owner, who'd be listening? And I found this. A giant radio telescope, in Parkes, Australia.
+HANK (plain; look=board): That's real. That's a real telescope.
+LENNY (whisper; look=cam; act=camlean): For seventeen years, it picked up strange signals. Little chirps. Like something deep in space, but wrong. Nobody could explain it.
+HANK (warm; look=partner; act=lean): No, this is true! They looked into it for years. And in 2015, they caught it.
+LENNY (alarm; look=partner): Caught what? What was it, Hank? What was out there?
+* beat 1.4
+HANK (dry; look=cam; board=sock,hotel,pigeon,medal,moon,dish,micro): It was the microwave.
+* beat 1.0
+LENNY (plain; look=partner): The what?
+HANK (plain; look=partner): The microwave oven. On site. People were opening the door before it finished. Every time somebody got impatient, the telescope heard a mystery.
+LENNY (whisper; look=board): Lunch.
+HANK (firm): No.
+LENNY (excited; look=board; act=gesture): It was lunch! Hank, don't you see it? The sock! Gone at check-out. That's eleven A.M. The pigeons! When do you see the most pigeons in the park?
+HANK (sheepish; look=notes): Lunch.
+LENNY (excited): The telescope hears the whole universe, and what is it? Lunch! And who's running the moon?
+HANK (plain; look=partner): Nobody's running the moon.
+LENNY (proud; look=cam; board=sock,hotel,pigeon,medal,moon,dish,micro,boss): Because they're at lunch!
+* sfx sting
+* beat 1.0
+LENNY (whisper; look=cam; act=camlean): There is no secret group running the world, truth seekers. It's worse. They stepped out. They'll be back in five minutes. It's been five minutes since 1974.
+* beat 1.2
+HANK (plain; look=board): That's the most reasonable thing you've ever said.
+LENNY (alarm; look=partner): You agree with me?
+HANK (firm; look=cam): I didn't say that.
+LENNY (excited; look=cam): He agrees with me! Hank, you're on the board!
+HANK (alarm; look=under): I'm tied to the board.
+LENNY (sheepish; look=desk): That's the string.

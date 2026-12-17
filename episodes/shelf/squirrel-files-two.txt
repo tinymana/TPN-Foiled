@@ -1,0 +1,37 @@
+kind: squirrel
+title: The Squirrel Files
+topic: squirrels
+basis: mixed
+memory: Hank counted the squirrels in the park. The squirrels may have counted Hank.
+gag: squirrels, yeti
+
+@photo sq art=squirrel stamp=ours title="Subject 12, again" cap="Same tree. Same look."
+@photo nuts art=acorn stamp=record title="3,000" cap="How many nuts one squirrel can bury in a season" src="Scientific American|https://www.scientificamerican.com/article/do-squirrels-remember-where-they-buried-their-nuts"
+
+* lights low
+HANK (whisper; look=cam; act=camlean): The Squirrel Files. I went back to the park.
+LENNY (warm; look=partner): How was it?
+HANK (firm; look=partner): People stared.
+LENNY (plain): At the squirrels?
+* beat 1.2
+HANK (plain; look=notes): Sure.
+HANK (plain; look=screen; show=nuts; act=glasses): Scientific American says a single squirrel can bury up to three thousand nuts in a season.
+LENNY (plain; look=partner): That's a lot of nuts.
+HANK (whisper; look=partner; act=lean): It's not a meal, Lenny. It's a supply line.
+* beat 1.0
+LENNY (plain; look=partner): For what?
+HANK (firm; look=cam; act=gesture): I don't know! Nobody asks! There are three thousand nuts per squirrel under that park, and people are having picnics on top of it!
+LENNY (warm; look=cam): I want the viewers to know I'm the calm one tonight.
+HANK (whisper; look=screen; show=sq): So I sat on the bench. And I counted them. Fourteen. And then Subject Twelve came down the tree, and sat across from me. And looked at me. And did this.
+* beat 1.6
+LENNY (plain; look=partner): What's that?
+HANK (whisper; look=cam): It was counting.
+* beat 1.6
+LENNY (whisper; look=partner): How many did it get?
+HANK (whisper; look=partner): One.
+* sfx chitter
+* beat 1.2
+LENNY (whisper; look=up; act=startle): Was that in here?
+HANK (firm; look=cam): Cut the lights.
+* lights up
+LENNY (plain; look=cam; hide): Somebody turned them up.

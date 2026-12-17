@@ -1,0 +1,15 @@
+kind: cold_open
+title: A quarter past
+basis: ours
+gag: watches
+
+LENNY (plain; look=partner): What time is it, Hank?
+HANK (plain; look=notes): It's a quarter past two.
+LENNY (plain; look=partner): Which watch was that?
+HANK (firm; look=notes): The watch.
+* beat 1.0
+LENNY (whisper; look=under): What do the other forty-six say?
+* sfx ticks
+HANK (dry; look=cam): The same thing. That's the point of them.
+* beat 1.2
+LENNY (whisper; look=cam; act=camlean): He's got them up to the elbow.

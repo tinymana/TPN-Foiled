@@ -1,0 +1,5 @@
+kind: opening
+title: FOILED!
+basis: ours
+
+ANNOUNCER (plain): Broadcasting from an undisclosed location, somewhere beneath an undisclosed location. Two investigators. Zero credentials. Unlimited aluminum foil. This is FOILED!

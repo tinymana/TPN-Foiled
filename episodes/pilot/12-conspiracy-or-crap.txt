@@ -1,0 +1,56 @@
+kind: crap
+title: Conspiracy or Crap?
+basis: mixed
+memory: Hank lost Conspiracy or Crap two to one because the truth was stupider than he allowed for.
+gag: gary, employment
+disagreement: Whether the 1904 marathon counts as a conspiracy or just a bad Tuesday.
+
+@photo emu art=emu stamp=record title="Western Australia, 1932" cap="Soldiers with machine guns, sent after emus" src="Wikipedia: Emu War|https://en.wikipedia.org/wiki/Emu_War"
+@photo spoon art=tower stamp=ours title="The Leaning Tower, 1961" cap="Straight, until the photographers asked"
+@photo race art=runner stamp=record title="St. Louis, August 30, 1904" cap="First man over the line had taken a car" src="Olympics.com|https://olympics.com/en/news/st-louis-marathon-the-strangest-race-in-olympic-history"
+@photo cats art=cat stamp=record title="CIA memo, March 1967" cap="Subject: trained cats. The rest is blacked out." src="National Security Archive|https://unredacted.com/2010/03/05/document-friday-acoustic-kitty/"
+
+* sfx sting
+LENNY (excited; look=cam): It's time for Conspiracy or Crap! I read a story. Hank says if it happened, or if it's crap!
+HANK (proud; look=cam; act=glasses): I'm undefeated at this.
+LENNY (whisper; look=cam): He's oh for nine.
+LENNY (excited; look=partner; show=emu): Number one! In 1932, Australia sent soldiers with machine guns to fight a flock of emus. And it went badly. For the soldiers!
+HANK (firm; look=partner): Crap. That's a cartoon.
+* sfx buzz
+LENNY (proud; look=cam): It happened!
+HANK (alarm; look=screen): It did not.
+LENNY (firm; look=screen; act=point): The Emu War! Thousands of emus were eating the wheat. The army sent a major, two machine guns, and ten thousand rounds. In the first week they used a quarter of the bullets, and the emus just... ran around.
+HANK (plain; look=notes): Who won?
+LENNY (plain; look=partner): There are still emus, Hank.
+* beat 1.2
+HANK (tired; look=notes; act=write): One nothing.
+LENNY (excited; look=partner; show=spoon): Number two! The Leaning Tower of Pisa stood up perfectly straight until 1961, when they tilted it, so people would have something to pretend to hold up!
+HANK (firm; look=partner; act=lean): Crap. It started to lean while they were building it. Eight hundred years ago. The ground was soft.
+* sfx ding
+LENNY (sheepish; look=desk): Crap is correct. I wrote that one.
+HANK (proud; look=cam): One all.
+LENNY (firm; look=cam): I'd still check the photographs.
+LENNY (excited; look=partner; show=race): Number three! The 1904 Olympic marathon, in St. Louis. The first man across the finish line had taken a car.
+HANK (dry; look=partner): You can't win a marathon in a car.
+LENNY (plain): He didn't win. They caught him. He said he was joking.
+HANK (plain; look=cam): So who did win?
+LENNY (firm; look=screen): A man whose trainers had been giving him brandy, raw eggs, and strychnine.
+HANK (alarm; look=partner): That's rat poison!
+LENNY (plain): And the fellow in fourth place stopped to eat some apples. They were rotten. So he lay down and had a nap.
+* beat 1.0
+HANK (plain; look=partner): He had a nap, and came fourth?
+LENNY (warm): He came fourth, Hank.
+* beat 1.0
+HANK (firm; look=cam): Crap. It's crap. Nobody would run an Olympics like that.
+* sfx buzz
+LENNY (proud; look=cam): It happened! All of it!
+HANK (tired; act=facepalm): I have a degree.
+LENNY (whisper; look=cam; act=camlean): Bonus round. The CIA tried to turn cats into spies.
+HANK (firm; look=partner): Oh, come on.
+LENNY (firm; look=screen; show=cats): 1967. There's a memo. After years of research, they concluded that cats can be trained to move short distances.
+* beat 1.4
+HANK (plain; look=screen): That's all they got?
+LENNY (plain): Short distances.
+HANK (dry; look=partner): I could have told them that for nothing.
+LENNY (whisper; look=partner; act=lean): That's what makes it a conspiracy.
+HANK (tired; look=cam; hide): No. That's what makes it a budget.

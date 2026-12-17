@@ -1,0 +1,51 @@
+kind: foil_report
+title: The Foil Report
+basis: ours
+memory: The moon is under new management. Someone is raising the rent on the tides.
+memory: Self-checkout machines are conducting job interviews. Lenny made it to the second round.
+gag: gary, executives, watches
+
+@photo moon art=moon stamp=ours title="The moon, Tuesday" cap="Same moon. New owner."
+@memo letter art=letter stamp=ours title="NOTICE TO ALL TIDES" body="Effective immediately, high tide will be|billed separately from low tide.||Please have exact change.||The Management"
+@photo checkout art=checkout stamp=ours title="Lane 4" cap="Unexpected candidate in the bagging area"
+@photo hotel art=hotel stamp=ours title="Hotel, third floor" cap="Warm on the outside. Lined on the inside."
+@chart cart art=aisles stamp=ours title="Aisle plan, revised nightly" cap="The soup was last seen in 4"
+
+LENNY (proud; look=cam): This is The Foil Report. The news they wrapped up and put at the back of the fridge.
+HANK (plain; look=cam; act=glasses): Everything in this report was made up by Lenny. I've stamped it. You can see the stamp.
+LENNY (excited; look=screen; show=moon): Our top story. The moon has changed management!
+HANK (tired): It has not.
+LENNY (firm; look=partner): Have you looked at it lately? It's brighter. It's bigger at the weekend. That's a new owner trying to make an impression.
+HANK (dry; look=partner): That's a supermoon.
+LENNY (whisper; look=cam; act=camlean): Of course that's what they renamed it.
+HANK (plain; look=screen; show=letter): And this is the evidence?
+LENNY (plain; act=point): A letter. Slid under the door at low tide.
+HANK (dry; look=notes): This is your handwriting. You've spelled management with two Gs and a drawing of a moon.
+LENNY (firm): That's their logo, Hank.
+* beat 0.8
+LENNY (excited; look=cam; show=checkout): Retail! Self-checkout machines are conducting job interviews.
+HANK (tired; look=partner): Go on.
+LENNY (alarm): Think about it. It watches how you work. It tells you when you've made a mistake. It asks if you brought your own bag.
+HANK (dry): And?
+LENNY (firm; look=partner): What are your weaknesses, Hank? Because mine is produce. I panicked. I called a lime a small green orange.
+HANK (plain; look=partner): What did it say?
+LENNY (whisper; act=lean): It said, help is on the way.
+* beat 0.9
+LENNY (whisper): I've got a second interview Thursday.
+HANK (tired; look=cam; act=facepalm): Travel.
+LENNY (excited; show=hotel): Travel! Hotels are stealing your missing socks!
+HANK (firm; look=partner): You think you lost them at the hotel because you were at the hotel.
+LENNY (plain; look=cam): One sock, Hank. Never two. Two, you'd call the front desk. One, you blame yourself.
+* beat 0.7
+HANK (plain; look=up): That's actually well designed.
+LENNY (whisper; act=lean): What do you think the carpet's made of?
+HANK (alarm; look=cam): Let's do business.
+LENNY (proud; show=cart): Grocery stores are rearranging the aisles to test human memory. I have mapped it.
+HANK (dry; look=screen): This is a drawing of a maze with a soup in it.
+LENNY (firm): And did the mouse ever get told it was an experiment?
+HANK (tired; look=partner): You went in for soup and couldn't find it.
+LENNY (sheepish; look=desk): I was in there for two days.
+HANK (dry; look=cam; hide): Weather.
+LENNY (plain; look=up): There's a ceiling tonight.
+HANK (tired; look=cam): And that's The Foil Report. None of it happened.
+LENNY (whisper; look=cam; act=camlean): Yet.

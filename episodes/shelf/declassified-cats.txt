@@ -1,0 +1,41 @@
+kind: declassified
+title: Declassified
+topic: cats
+basis: record
+memory: A real CIA memo concluded that cats can be trained to move short distances.
+gag: gary, employment
+
+@memo memo art=letter stamp=record title="VIEWS ON TRAINED CATS" date="March 1967" body="Subject: [BLACKED OUT] Views on Trained Cats|[BLACKED OUT] for [BLACKED OUT] Use||Finding: cats can be trained to move|short distances.||Also: it would not be practical." foot="Our summary of the real document" src="National Security Archive|https://unredacted.com/2010/03/05/document-friday-acoustic-kitty/"
+@photo cat art=cat stamp=ours title="Artist's impression" cap="An agent, on her lunch"
+
+LENNY (whisper; look=cam; act=camlean): This is Declassified. Real documents. Real government. Real cats.
+HANK (plain; look=cam; act=glasses): I get to be useful in this one. Everything on that paper, I checked.
+HANK (plain; look=screen; show=memo): March, 1967. The Central Intelligence Agency. A report with the title, Views on Trained Cats. Then a black bar. Then the word for. Then another black bar. Then the word use.
+LENNY (excited; look=partner): For what use, Hank?
+HANK (dry; look=partner): That's the bar.
+LENNY (whisper; look=partner): What do we know?
+HANK (plain; look=cam): In the 1960s, the agency tried to make a cat into a listening device. People call the project Acoustic Kitty.
+LENNY (alarm; look=partner): They put a microphone in a cat?
+HANK (plain; look=partner): They did. It wasn't kind, and it didn't work.
+LENNY (firm; look=cam): Because it was a cat!
+HANK (dry; look=cam): Because it was a cat.
+* beat 1.0
+LENNY (plain; look=partner): You can't send a cat to listen to somebody. A cat doesn't care what you're saying. That's the whole appeal.
+HANK (plain; look=screen): After all of that work, the report says the scientists proved one thing. That cats can, indeed, be trained to move short distances.
+* beat 1.6
+LENNY (whisper; look=partner): How short?
+HANK (plain; look=notes): It doesn't say.
+LENNY (firm): To the door?
+HANK (dry; look=partner; show=cat): They could already do to the door.
+* beat 1.0
+LENNY (warm; look=cam): So somewhere in Washington, a grown man in a tie wrote down, the cat went over there.
+HANK (plain; look=cam): And somebody else stamped it secret.
+LENNY (warm; look=partner): That's beautiful, Hank.
+HANK (plain; look=screen): And then the last line. They decided that in a real situation, it would not be practical.
+* beat 1.2
+LENNY (whisper; look=cam; act=camlean): I had a cat once. She'd have made a great spy. I told her everything. She told no one.
+HANK (dry; look=partner): What happened to her?
+LENNY (plain; look=partner): She moved. A short distance.
+* beat 1.4
+HANK (tired; look=cam; hide): Next door?
+LENNY (sheepish; look=desk): Next door.
