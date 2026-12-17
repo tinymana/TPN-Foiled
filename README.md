@@ -58,11 +58,11 @@ The top of `show/script.py` lists every kind, mood, look, act, picture and sound
 
 Every piece of evidence wears a stamp: **ON THE RECORD**, **UNVERIFIED**, **FOLKLORE** or **WE MADE THIS UP**. Code refuses a script whose real-world card has no source. The pilot's facts were checked against the pages it names.
 
-New segments about real subjects are written from that subject's Wikipedia article and nothing else. **Credit it in the YouTube description:** "Some facts come from Wikipedia contributors, CC BY-SA 4.0."
+Once a day the scout (`show/scout.py`) goes through Wikipedia's lists of odd but real things and brings back up to 14 new subjects, free. It skips people, crimes, deaths, faiths and politics. New segments about real subjects are written from that subject's Wikipedia article and nothing else. **Credit it in the YouTube description:** "Some facts come from Wikipedia contributors, CC BY-SA 4.0."
 
 ## New segments
 
-With a Claude key in `.env`, the writers' room keeps `buffer_minutes` of unseen show ready. `daily_usd` is the most it can spend in a day. Each script is checked for shape, repeats, made-up facts, real people and safety, and thrown out if it fails. Without a key the show reshuffles the scripts in `episodes/`.
+With a Claude key in `.env`, the writers' room keeps `buffer_minutes` of unseen show ready. Haiku writes it, and `claude_daily_usd` (25 cents) is the most it can spend in a day. Each script is checked for shape, repeats, made-up facts, real people and safety. One that fails goes back once to be fixed, then it's thrown out. Without a key the show reshuffles the scripts in `episodes/`.
 
 ## Change the show
 

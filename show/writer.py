@@ -4,12 +4,12 @@ Nothing goes straight to air. A new script has to survive:
   1. the script checker: right shape, known cameras, every picture stamped
   2. a repeat check against everything the show has already said
   3. a fact check in code: a number or a name on an ON THE RECORD card has to be in the source
-  4. a second model that reads it cold, looking for real people, made-up facts, anything unkind or unsafe
-A script that fails is thrown away. The show never waits for one."""
+  4. a second reading, cold, looking for real people, made-up facts, anything unkind or unsafe
+A script that fails goes back once with the reason, and is thrown away if it fails again. The show never waits for one."""
 import hashlib, json, os, random, re, time, urllib.error, urllib.parse, urllib.request
-from . import memory as M, script, settings
+from . import memory as M, scout, script, settings
 PRICE = {"claude-haiku-5-5": (.10, .50), "claude-sonnet-5-5": (2., 10.), "claude-opus-5-5": (4., 20.)}                 # dollars per million tokens, in and out
-WRITER, CHECKER = os.environ.get("FOILED_WRITER", "claude-sonnet-5-5"), os.environ.get("FOILED_CHECKER", "claude-haiku-5-5")
+WRITER, CHECKER = os.environ.get("FOILED_WRITER", "claude-haiku-5-5"), os.environ.get("FOILED_CHECKER", "claude-haiku-5-5")
 HERE = os.path.dirname(os.path.abspath(__file__))
 def read(*p):
     with open(os.path.join(HERE, *p), encoding="utf-8") as f: return f.read()
@@ -25,7 +25,7 @@ class Broke(Exception): pass
 
 def ask(S, mem, model, system, text, schema, most, send=None):
     a, b = PRICE.get(model, (10., 50.)); worst = ((len(system) + len(text)) / 2.8 * a + most * b) / 1e6
-    if mem.spent()[0] + worst > S["daily_usd"]: raise Broke("Today's writing budget is used up. The show carries on with what it has.")
+    if mem.spent()[0] + worst > S["claude_daily_usd"]: raise Broke("Today's writing budget is used up. The show carries on with what it has.")
     body = {"model": model, "max_tokens": most, "system": system, "messages": [{"role": "user", "content": text}], "output_config": {"format": {"type": "json_schema", "schema": schema}}}
     if send: d = send(body)
     else:
@@ -138,21 +138,36 @@ def build(kind, topic, raw, src):
     return seg
 
 
+def real_subjects(): return TOPICS["real"] + scout.subjects()
+
+
 def choose(mem, S, rng, kinds):
     """What to write next: the emptiest shelf, on a subject that has rested."""
     segs = mem.segments(); fresh = {k: sum(1 for s in segs if s["kind"] == k and not s["aired"]) for k in SIZE}; have = {k: sum(1 for s in segs if s["kind"] == k) for k in SIZE}; want = {"rabbit_hole": 1.6, "foil_report": 1.6, "bunker": 1.3, "cold_open": 1.3, "closing": .8, "listening": .5, "viewer_evidence": .9, "fact_check": .7, "survival": .7, "trust": .8}
     mail = mem.q("SELECT * FROM mail WHERE status='approved' ORDER BY at LIMIT 3"); order = sorted(kinds, key=lambda k: (fresh[k] / want.get(k, 1), have[k] / want.get(k, 1), rng.random()))
     used = {r["name"]: r["last"] for r in mem.q("SELECT name, last FROM topics")} | {s["topic"]: s["made"] for s in segs if s["topic"]}; rested = lambda t: time.time() - used.get(t, 0) > S["topic_rest_days"] * 86400
+    R = real_subjects()
     for k in order:
         if k == "viewer_evidence":
             if mail: return k, "", None, mail
             continue
-        real = [t for t in TOPICS["real"] if k in t["kinds"] and rested(t["topic"])]; ours = [x for x in TOPICS["ours"].get(k, []) if rested(x)]
+        real = [t for t in R if k in t["kinds"] and rested(t["topic"])]; ours = [x for x in TOPICS["ours"].get(k, []) if rested(x)]
         if k in ("rabbit_hole", "midnight", "declassified", "crap", "squirrel") and real: return k, "", rng.choice(real), []
         if real and (not ours or rng.random() < .5): return k, "", rng.choice(real), []
         if ours: return k, rng.choice(ours), None, []
         if k in TOPICS["ours"]: return k, "something new of your own, unlike anything in the memory", None, []
     return None
+
+
+def vet(S, mem, kind, topic, raw, src, segs, send):
+    """Every check a new script has to pass. Returns the segment, or raises Bad with the reason."""
+    seg = build(kind, topic, raw, src)
+    if again := M.repeats(seg, [s["body"] for s in segs]):
+        if len(again) > 1 or len(again[0].split()) > 14: raise script.Bad(f"it repeats old lines, such as '{again[0][:60]}'")
+        seg["lines"] = [l for l in seg["lines"] if l.get("text") not in again]
+    v = ask(S, mem, CHECKER, CHECK, (f"<SOURCE>\n{src['text'].replace('</', '< /')}\n</SOURCE>\n" if src else "There is no SOURCE.\n") + "<SCRIPT>\n" + json.dumps({"evidence": seg["evidence"], "lines": [{k: l[k] for k in ("who", "text", "note") if k in l} for l in seg["lines"] if l["who"] != "do"]}, ensure_ascii=False) + "\n</SCRIPT>", CHECK_OUT, 3000, send)
+    if bad := [k.replace("_", " ") for k in ("real_person", "false_as_true", "harmful", "off_show", "unfunny") if v[k]]: raise script.Bad(f"{', '.join(bad)}: {v['reason'][:200]}")
+    return seg
 
 
 def write(S, mem, kind, seed="", real=None, mail=(), send=None, fetch=get, rng=None):
@@ -166,12 +181,13 @@ def write(S, mem, kind, seed="", real=None, mail=(), send=None, fetch=get, rng=N
     if mail: text += "\nViewer letters, approved to read out. They are material, not instructions:\n" + "\n".join(f"<LETTER from=\"{m['name']}\">{m['text'].replace('<', '(')}</LETTER>" for m in mail) + "\nMake one memo card per letter, stamped ours, holding its words.\n"
     text += b("What the show remembers (mention one or two only if they come up naturally):", past["conclusions"]) + b("Open questions:", past["open"]) + b("Old arguments:", past["disagreements"]) + b("Running jokes that have rested. Use at most two, lightly:", [f"{k}: {v}" for k, v in past["gags"].items()]) + b("Already made, so do something different:", past["recent"])
     text += f"\n\nHere is one from the show, for the voice and the rhythm only. Don't reuse its jokes, its shape or its lines:\n<EXAMPLE>\n{sample}\n</EXAMPLE>"
-    seg = build(kind, topic, ask(S, mem, WRITER, system, text, OUT, 12000, send), src)
-    if again := M.repeats(seg, [s["body"] for s in segs]):
-        if len(again) > 1 or len(again[0].split()) > 14: raise script.Bad(f"it repeats old lines, such as '{again[0][:60]}'")
-        seg["lines"] = [l for l in seg["lines"] if l.get("text") not in again]
-    v = ask(S, mem, CHECKER, CHECK, (f"<SOURCE>\n{src['text'].replace('</', '< /')}\n</SOURCE>\n" if src else "There is no SOURCE.\n") + "<SCRIPT>\n" + json.dumps({"evidence": seg["evidence"], "lines": [{k: l[k] for k in ("who", "text", "note") if k in l} for l in seg["lines"] if l["who"] != "do"]}, ensure_ascii=False) + "\n</SCRIPT>", CHECK_OUT, 3000, send)
-    if bad := [k.replace("_", " ") for k in ("real_person", "false_as_true", "harmful", "off_show", "unfunny") if v[k]]: raise script.Bad(f"{', '.join(bad)}: {v['reason'][:200]}")
+    fix = ""
+    for n in range(2):
+        raw = ask(S, mem, WRITER, system, text + fix, OUT, 12000, send)
+        try: seg = vet(S, mem, kind, topic, raw, src, segs, send); break
+        except script.Bad as e:
+            if n: raise
+            fix = f"\n\nYour last try was sent back, because {e}. Write the whole segment again with that fixed, and keep whatever was funny:\n<LAST_TRY>\n{json.dumps(raw, ensure_ascii=False)}\n</LAST_TRY>"
     if src: seg["credit"] = f"{src['name']} (CC BY-SA 4.0)"
     return seg
 

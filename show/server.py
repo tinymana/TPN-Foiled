@@ -1,7 +1,7 @@
 """FOILED! on the streaming PC. Start it with START_FOILED, then point OBS at http://127.0.0.1:8011/studio/?obs
 The producer's dashboard is at http://127.0.0.1:8011/ . It answers only to this PC."""
 import collections, http.server, json, mimetypes, os, random, re, sys, threading, time, traceback, urllib.parse
-from . import memory as M, schedule, script, settings, voice, writer
+from . import memory as M, schedule, scout, script, settings, voice, writer
 S = settings.load(); PORT = int(os.environ.get("FOILED_PORT", "8011")); ROOT = settings.ROOT; SILENT = os.environ.get("FOILED_SILENT") == "1" or "--silent" in sys.argv
 mem = booth = None; LOCK = threading.RLock(); QUEUE, DONE = [], collections.deque(maxlen=40); NOW = {"air": None, "at": 0, "seg": None, "block": 0}; PULSE = {"at": 0}; DESK = {"cam": None, "captions": bool(S["captions"]), "volume": 1.0, "cmd": 1, "act": "", "writing": True}
 public_keys = ("id", "kind", "title", "basis", "evidence", "tag", "next", "credit")
@@ -97,20 +97,27 @@ def unseen(): return sum(schedule.length(r["body"], dur) for r in mem.segments()
 def write_one(req=None):
     kinds = [k for k in writer.SIZE]
     if req:
-        kind, topic = req["kind"], req["topic"]; real = next((t for t in writer.TOPICS["real"] if t["wiki"].lower() == topic.lower()), None) or ({"topic": re.sub(r"\W+", "_", topic.lower()), "wiki": topic} if req["what"] == "real" else None); job = (kind, "" if real else topic, real, [])
+        kind, topic = req["kind"], req["topic"]; real = next((t for t in writer.real_subjects() if t["wiki"].lower() == topic.lower()), None) or ({"topic": re.sub(r"\W+", "_", topic.lower()), "wiki": topic} if req["what"] == "real" else None); job = (kind, "" if real else topic, real, [])
     else: job = writer.choose(mem, S, random.Random(), kinds)
     if not job: return False
     k, seed, real, mail = job; writer.STATE["doing"] = f"Writing {script.KINDS[k]}" + (f": {real['wiki']}" if real else f": {seed}" if seed else "")
-    for n in range(2):
-        try: seg = writer.write(S, mem, k, seed, real, mail); break
-        except (script.Bad, ValueError, KeyError, StopIteration) as e:
-            mem.say(f"Threw out a script for {script.KINDS[k]}. {e}"); seg = None
-            if "no source" in str(e): break
+    try: seg = writer.write(S, mem, k, seed, real, mail)
+    except (script.Bad, ValueError, KeyError, StopIteration) as e: mem.say(f"Threw out a script for {script.KINDS[k]}. {e}"); seg = None
     if seg:
         mem.add(seg, "claude"); mem.spent(0, 1); mem.say(f"New segment: {script.KINDS[k]}, {seg['title']}"); want()
         for m in mail: mem.do("UPDATE mail SET status='used', segment=? WHERE n=?", seg["id"], m["n"])
     elif real: mem.do("INSERT INTO topics(name, uses, last) VALUES(?,0,?) ON CONFLICT(name) DO UPDATE SET last=excluded.last", real["topic"], time.time())      # don't hammer a subject that isn't working
     return seg
+
+
+def scouting_loop():
+    """Once a day: new odd subjects from Wikipedia. Free, with or without a Claude key."""
+    while True:
+        try:
+            if scout.due():
+                n = scout.look([t["wiki"] for t in writer.TOPICS["real"]], writer.wiki, writer.get); mem.say(f"The scout found {n} new subjects on Wikipedia." if n else "The scout came back with nothing new today.")
+        except Exception as e: print("scout:", repr(e), flush=True)
+        time.sleep(1800)
 
 
 def writing_loop():
@@ -149,8 +156,8 @@ def state():
     return {"live": on, "warn": warn, "pulse": PULSE if on else None, "now": {"title": NOW["seg"]["title"], "kind": script.KINDS[NOW["seg"]["kind"]], "at": NOW["at"]} if NOW["seg"] else None, "desk": DESK, "silent": SILENT,
             "queue": [{"air": q["air"], "kind": script.KINDS[q["seg"]["kind"]], "title": q["seg"]["title"], "len": round(schedule.length(q["seg"], dur)), "ready": ready(q["seg"])} for q in QUEUE if q["air"] != NOW["air"]][:24],
             "shelf": sorted(({"id": r["id"], "kind": script.KINDS[r["kind"]], "title": r["title"], "origin": r["origin"], "aired": r["aired"], "last": r["last"], "ready": ready(r["body"]), "len": round(schedule.length(r["body"], dur))} for r in segs), key=lambda r: (r["kind"], r["title"])),
-            "voice": "no voices in this mode" if SILENT else booth.state, "waiting": len(booth.q) if booth else 0, "unseen": round(unseen(), 1), "buffer": S["buffer_minutes"], "writer": {**writer.STATE, "key": writer.have_key(), "spent": round(mem.spent()[0], 3), "made": mem.spent()[1], "daily_usd": S["daily_usd"], "max": S["new_segments_per_day"]},
-            "kinds": {k: v for k, v in script.KINDS.items() if k in writer.SIZE}, "subjects": sorted(t["wiki"] for t in writer.TOPICS["real"]), "requests": [dict(r) for r in mem.q("SELECT * FROM requests ORDER BY at DESC LIMIT 6")], "mail": [dict(r) for r in mem.q("SELECT * FROM mail WHERE status IN ('waiting','held','approved') ORDER BY at DESC LIMIT 40")],
+            "voice": "no voices in this mode" if SILENT else booth.state, "waiting": len(booth.q) if booth else 0, "unseen": round(unseen(), 1), "buffer": S["buffer_minutes"], "writer": {**writer.STATE, "key": writer.have_key(), "spent": round(mem.spent()[0], 3), "made": mem.spent()[1], "daily_usd": S["claude_daily_usd"], "max": S["new_segments_per_day"]},
+            "kinds": {k: v for k, v in script.KINDS.items() if k in writer.SIZE}, "subjects": sorted({t["wiki"] for t in writer.real_subjects()}), "requests": [dict(r) for r in mem.q("SELECT * FROM requests ORDER BY at DESC LIMIT 6")], "mail": [dict(r) for r in mem.q("SELECT * FROM mail WHERE status IN ('waiting','held','approved') ORDER BY at DESC LIMIT 40")],
             "memory": {k: [{"n": r["n"], "text": r["text"]} for r in mem.q("SELECT n, text FROM facts WHERE kind=? ORDER BY at DESC LIMIT 30", k)] for k in ("memory", "open", "disagreement")}, "gags": [dict(r) | {"text": M.GAGS.get(r["name"], "")} for r in mem.q("SELECT * FROM gags ORDER BY uses DESC")], "strings": [dict(r) for r in mem.q("SELECT a, b FROM strings ORDER BY at DESC LIMIT 20")], "log": [dict(r) for r in mem.q("SELECT at, text FROM log ORDER BY n DESC LIMIT 25")]}
 
 
@@ -247,7 +254,7 @@ def setup():
 def main():
     try: srv = Server(("127.0.0.1", PORT), Page)
     except OSError: print(f"FOILED! is already running at http://127.0.0.1:{PORT}/"); return
-    n = setup(); mem.say(f"FOILED! is open with {n} scripts." + (" Silent demo: captions, no voices." if SILENT else "")); threading.Thread(target=writing_loop, daemon=True).start()
+    n = setup(); mem.say(f"FOILED! is open with {n} scripts." + (" Silent demo: captions, no voices." if SILENT else "")); threading.Thread(target=writing_loop, daemon=True).start(); threading.Thread(target=scouting_loop, daemon=True).start()
     def sweep():
         while True: time.sleep(6 * 3600); voice.tidy({voice.name(l) for r in mem.segments() for l in r["body"]["lines"] if spoken(l)})
     if not SILENT: threading.Thread(target=sweep, daemon=True).start()

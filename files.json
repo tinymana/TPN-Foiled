@@ -3,13 +3,14 @@
 "show/dashboard.html": "e74735e65b991d2ce345bd574745149d85222ff7",
 "show/memory.py": "413f8f01c1a6485f0a77c7263a4d70ec5c2f353a",
 "show/schedule.py": "f38c7112bc42a49f3f03bc03d0a21e99b1e49f2b",
+"show/scout.py": "4cf5d3b242ddef9042b704ea56b2eeb6175d42df",
 "show/script.py": "2f5fab49058f0e10c7557d3e8f7cea5164ff170e",
-"show/server.py": "e2c35346cf12d2c87cd31e3f144afd083509dc9f",
-"show/settings.py": "f0b3d75a2fa72cb49258ad37a77f22dd9dd98de1",
+"show/server.py": "8ea5d99b520dcbbdc136713e332f5bedb99dd3c5",
+"show/settings.py": "59727b5d0fe97eded0abf7276b4f8bd9ffa3f963",
 "show/topics.json": "cf94e1b71d5f611a67b45ad38d88c8d827076cfa",
 "show/voice.py": "36228dce788d3d8ef6c73c6a9084d6bc3137b547",
 "show/voice_worker.py": "3f1eab3cd854b5878b38a3642f41b6d070293c41",
-"show/writer.py": "19790a2d22a2703542a6013f8e0e4443b92aad50",
+"show/writer.py": "68f5fa86a9710deb398f2e801970db1d81acc480",
 "show/bible/hank.md": "5dd403e81b8ebfd47be6072700cf909b215e07b9",
 "show/bible/lenny.md": "8b1b155cadb53e9a4f86304e679fb6b89cfd771c",
 "show/bible/show.md": "c800e700e39dcae7134dad382720b267dcedf906",
@@ -101,5 +102,5 @@
 "episodes/shelf/string-after-you.txt": "3038e31ddbb5e6d3390c180c976aa7799d6ab708",
 "episodes/shelf/survival-sandwich.txt": "132b47bbbfc175dbd389fa3c4cbd60eec6193b8b",
 "episodes/shelf/trust-emergency.txt": "81df1e585381e4771dd427fec478f4747abf1593",
-"settings.json": "aeaf5f6ba01508b18038847540b9bdae6715755c"
+"settings.json": "56c835714b7c1d19e522178ebac5ae6b874f7574"
 }
