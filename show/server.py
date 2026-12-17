@@ -59,7 +59,7 @@ def give(item):
 def after(air):
     """The next thing to play. Never waits: if the next part isn't recorded yet, something that is goes out instead."""
     with LOCK:
-        if air and (k := next((i for i, q in enumerate(QUEUE) if q["air"] == air), None)) is not None: del QUEUE[:k + 1]
+        if air and (k := next((i for i, q in enumerate(QUEUE) if q["air"] == air), None)) is not None: QUEUE[:k + 1] = [q for q in QUEUE[:k] if q["air"].startswith("cue-")]          # something you asked for is never lost to a skip
         if len(QUEUE) < 3: deal()
         if not QUEUE: return None
         if ready(QUEUE[0]["seg"]): return QUEUE[0]
