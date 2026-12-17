@@ -1,0 +1,70 @@
+kind: string
+title: Follow the String
+topic: after_you
+basis: ours
+memory: Lenny's string proved that everything is late because two people are stuck in a doorway, being polite.
+gag: board, phone
+
+@photo doorway art=door stamp=ours title="A doorway" cap="Two people. One door. Nobody moving."
+@photo lift art=lift stamp=ours title="Elevator" cap="Held open since 9:15"
+@photo geese art=goose stamp=ours title="Geese, flying south" cap="In a V. Everybody wants to be second."
+@photo phone art=phone stamp=ours title="A phone call" cap="No, you hang up"
+@photo lane art=checkout stamp=ours title="Lane 4" cap="He's only got two things. Let him go first."
+@photo moon art=moon stamp=ours title="The moon" cap="Waiting for somebody to say something"
+@photo first art=suit stamp=ours title="The first man" cap="Still holding the door"
+
+LENNY (excited; look=board; board=): Follow the String! Hank, I got the good string!
+HANK (tired; look=partner): I saw the receipt.
+LENNY (whisper; look=cam; act=camlean): I want to know one thing tonight. Why is everything late?
+HANK (plain; look=partner): What's late?
+LENNY (firm; look=partner): Buses. Packages. Spring. You, on Tuesday.
+HANK (firm; look=partner): I was four minutes early on Tuesday.
+LENNY (whisper; look=cam): That's what made me suspicious.
+* beat 0.8
+LENNY (firm; look=board; board=doorway): So I start with one doorway. Two people get there at the same time. What do they say?
+HANK (plain; look=partner): After you.
+LENNY (excited; look=board; act=point): After you! And the other one says?
+HANK (plain; look=partner): No, after you.
+* beat 1.2
+LENNY (whisper; look=partner): And how does that end, Hank?
+HANK (plain; look=notes): One of them goes.
+LENNY (firm; look=partner): Which one?
+* beat 1.3
+HANK (plain; look=notes): I always assumed somebody did.
+LENNY (excited; look=cam; board=doorway,lift): Now. Why were they in the doorway? They were going to the elevator! And there's a fella in there with his arm out, holding it for them!
+HANK (tired; look=board): And he can't leave either.
+LENNY (proud; look=partner): He's getting it, folks.
+LENNY (firm; look=board; board=doorway,lift,lane): He was on his way to the store. There's a line. Nine people. And every one of them is saying, you've only got two things, you go ahead.
+HANK (plain; look=partner): That's good manners.
+LENNY (alarm; look=partner): It's a backlog, Hank!
+* beat 0.9
+LENNY (excited; look=cam; board=doorway,lift,lane,phone): So somebody calls home to say they'll be late. And then it's time to hang up.
+HANK (tired; look=up): Oh, no.
+LENNY (whisper; look=cam): You hang up. No, you hang up.
+HANK (dry; look=phone): I had an aunt and uncle who did that for a winter.
+* beat 1.2
+LENNY (firm; look=board; board=doorway,lift,lane,phone,geese): It's in nature! Geese! They fly in a V. You know why it's a V?
+HANK (plain; look=partner; act=glasses): It saves them energy.
+LENNY (firm; look=cam): It's a line where nobody wants to go first!
+* beat 1.0
+HANK (plain; look=board): That is sort of what it is.
+LENNY (excited; look=board; board=doorway,lift,lane,phone,geese,moon): And that takes us to the moon!
+HANK (tired; look=partner): It does every week.
+LENNY (whisper; look=partner): We went there. We said hello. We came home. And we thought, well, it's their turn now.
+* beat 1.8
+HANK (plain; look=up): And they think it's ours.
+LENNY (whisper; look=up): They've been sitting up there with the kettle on, Hank.
+* beat 1.5
+LENNY (excited; look=cam; board=doorway,lift,lane,phone,geese,moon,first): So I followed the string all the way back! To the first one! One man, in a nice coat, at one door, who said, after you. And nobody has gone through it yet!
+* sfx sting
+* beat 1.2
+HANK (plain; look=board): So there's no plot.
+LENNY (warm; look=cam): There's no plot. Everybody's just being nice, and it's holding up the whole world.
+* beat 1.4
+HANK (warm; look=partner): I don't hate that one.
+LENNY (proud; look=partner): You want to get a coffee?
+HANK (plain; look=partner): All right. You go ahead.
+* beat 1.2
+LENNY (plain; look=partner): No. You first.
+* beat 2.6
+HANK (whisper; look=cam): This is how it happens.

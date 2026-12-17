@@ -1,0 +1,56 @@
+kind: trust
+title: Trust No One
+topic: emergency_contact
+basis: ours
+memory: Hank is Lenny's emergency contact. Under relationship, Lenny wrote Hank.
+memory: Lenny is now Hank's emergency contact. He has to answer the phone.
+gag: phone, yeti, gary
+
+@memo form art=file stamp=ours title="IN CASE OF EMERGENCY" body="Name: L. Leek|Allergies: Tuesdays|Contact: Hank|Relationship: Hank"
+@memo form2 art=file stamp=ours title="IN CASE OF EMERGENCY" body="Name: H. Doubt|Allergies: none|Contact: to follow|Relationship: to follow"
+
+* redlight on
+HANK (firm; look=cam; act=glasses): Trust No One. Tonight, I'm running the investigation.
+LENNY (alarm; look=partner): On who?
+HANK (firm; look=partner): I was doing the filing, and I found this.
+* beat 0.8
+LENNY (whisper; look=screen; show=form): That's private.
+HANK (plain; look=screen): It's a form. From your first week. In case of emergency, call. And it says Hank.
+LENNY (firm; look=cam): It could be a different Hank.
+HANK (plain; look=screen): Relationship. And in that box, you've also written Hank.
+* beat 1.5
+LENNY (sheepish; look=desk): It was a small box.
+HANK (firm; look=partner; act=lean): Lenny, we'd known each other for four days.
+LENNY (firm; look=partner): You lent me a pen!
+HANK (dry; look=partner): You stole that pen.
+LENNY (plain; look=partner): You let me.
+* beat 1.2
+HANK (plain; look=notes): What about Gary? Why isn't it Gary?
+LENNY (whisper; look=partner): If it's an emergency, Hank, Gary already knows.
+* beat 0.9
+HANK (plain; look=partner): You must have family.
+LENNY (plain; look=desk): I've got a sister. She's got a nice porch. She asked me to stop checking under it.
+* beat 1.6
+HANK (plain; look=notes): What would I even do? If they called?
+LENNY (plain; look=partner): You'd say, is he all right. In that voice.
+HANK (firm; look=partner): What voice?
+LENNY (warm; look=partner): That one.
+* beat 1.8
+HANK (firm; look=cam; act=startle): Well. The investigation is closed.
+LENNY (excited; look=cam): Not so fast! I've seen yours!
+HANK (alarm; look=partner): You have not.
+LENNY (proud; look=screen; show=form2): Contact. To follow. Relationship. To follow. Eight months, Hank! What's following?
+HANK (sheepish; look=notes; act=turn): I was going to put my mother. But she's very high up, and there's no signal.
+* beat 1.5
+LENNY (plain; look=partner): I could be it.
+HANK (dry; look=partner): You'd have to pick up the phone.
+LENNY (firm; look=partner): I'd pick up the phone.
+HANK (firm; look=partner): You have never once picked up the phone.
+LENNY (firm; look=partner; act=lean): If it was about you, I would.
+* beat 2.2
+HANK (warm; look=notes; act=write): L. E. E. K.
+* redlight off
+* phone ring 4
+LENNY (alarm; look=phone; act=startle; hide): Don't answer that!
+HANK (dry; look=cam): It's going very well so far.
+* phone stop

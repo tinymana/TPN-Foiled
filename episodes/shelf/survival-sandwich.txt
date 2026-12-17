@@ -1,0 +1,49 @@
+kind: survival
+title: Bunker Survival
+topic: rationing
+basis: ours
+memory: They tried to make one sandwich last eleven days. It lasted until Wednesday, which was also that afternoon.
+gag: coffee, employment
+
+@photo lunch art=sandwich stamp=ours title="The sandwich" cap="Must last 11 days"
+@memo plan art=list stamp=ours title="RATIONING PLAN, by H. Doubt" body="Day 1: a corner.|Day 2: the opposite corner.|Day 6: the middle. (Holiday.)|Day 11: crust. Reflect."
+
+LENNY (firm; look=cam; act=lean): Bunker Survival! Tonight. The food's run out.
+HANK (plain; look=partner): There's a wall of beans behind you.
+LENNY (plain; look=partner): And a drawing of a can opener.
+* beat 1.0
+HANK (tired; look=cam): Tonight, the food's run out.
+LENNY (excited; look=screen; show=lunch): All that's left is one sandwich! And it has to last us eleven days!
+HANK (plain; look=partner): Why eleven?
+LENNY (plain; look=partner): Ten's obvious.
+HANK (proud; look=cam; act=glasses): I've drawn up a plan. This is the sort of thing I was hired for.
+HANK (proud; look=screen; show=plan): You don't look at it as a sandwich. You look at it as a budget. Day one, we share a corner.
+LENNY (whisper; look=partner): Which corner?
+HANK (plain; look=partner): It doesn't matter.
+LENNY (firm; look=partner): It'll matter by day five, Hank.
+* beat 0.9
+HANK (firm; look=screen): Day two, the opposite corner. That way the sandwich stays balanced.
+LENNY (warm; look=cam): He thinks of everything.
+HANK (plain; look=screen): Day six is the middle. I've put that down as a holiday.
+LENNY (warm; look=partner): Do we get dressed up?
+HANK (plain; look=partner): I hadn't thought. We could.
+* beat 1.2
+LENNY (whisper; look=desk): I've got a question about Wednesday.
+HANK (plain; look=notes): Wednesday's the left side.
+LENNY (sheepish; look=desk): What if Wednesday was already gone?
+* beat 1.6
+HANK (firm; look=partner): Lenny.
+LENNY (sheepish; look=desk): And some of Thursday.
+HANK (alarm; look=partner): We are forty seconds into day one!
+LENNY (firm; look=partner; act=gesture): I panicked! You made a chart! I've never wanted a sandwich so much in my life!
+* beat 1.3
+HANK (tired; look=notes; act=write): All right. We can bring the holiday forward.
+LENNY (plain; look=partner): About the holiday.
+* beat 1.8
+HANK (plain; look=partner): You ate the middle.
+LENNY (whisper; look=cam): I got a little dressed up.
+* beat 1.4
+HANK (firm; look=partner): So what's left?
+LENNY (plain; look=desk): Reflect.
+* beat 1.6
+HANK (dry; look=cam; hide): Remember to store food. And remember who you're storing it with.

@@ -1,0 +1,58 @@
+kind: ordinary
+title: What They Don't Want You to Know
+topic: junk_drawer
+basis: ours
+memory: The can opener was in the junk drawer for about four seconds. Then it was a key.
+memory: Hank's junk drawer at home has a label on it. The label says Other.
+gag: employment, door
+open: What is the drawer building?
+
+@photo keys art=key stamp=ours title="Keys, 11" cap="None of them open anything you own"
+@memo menu art=letter stamp=ours title="MENU" body="Soup of the day.||The day was in 1998.||We have closed."
+@photo one art=screw stamp=ours title="This" cap="Nobody knows. Nobody's going to throw it out."
+
+* lights low
+LENNY (whisper; look=cam; act=camlean): It's in your kitchen. Third one down. It doesn't close all the way, and you've stopped wondering why.
+HANK (tired; look=cam): It's the junk drawer.
+LENNY (firm; look=cam): That's what it wants to be called.
+HANK (plain; look=partner): You put things in it, when you don't know where they go.
+LENNY (excited; look=partner; act=point): When? When did you? Name one time you put a thing in there!
+* beat 1.2
+HANK (plain; look=notes): I can't think of a particular time.
+LENNY (whisper; look=screen; show=keys): Eleven keys. What do they open?
+HANK (plain; look=partner): Old locks.
+LENNY (firm; look=partner): You've lived in one house!
+* beat 0.9
+LENNY (excited; look=screen; show=menu): A menu, from a place that shut. A battery, and you don't know if it's a good battery. And then, Hank, then there's this.
+HANK (plain; look=screen; show=one; act=lean): What is that?
+LENNY (whisper; look=cam): Exactly. It's a part. Off of something. And you'll never throw it out, because the second you do, something in the house is going to stop.
+* beat 1.3
+HANK (sheepish; look=cam): That's completely true.
+LENNY (firm; look=cam): String. Tape. One birthday candle. It isn't storing things, truth seekers. It's collecting the parts.
+HANK (whisper; look=partner): For what?
+LENNY (whisper; look=partner): It hasn't got everything yet.
+* beat 1.4
+HANK (firm; look=cam; act=glasses): I'd like to calm this down. Mine, at home, is perfectly organized. It has a label.
+LENNY (plain; look=partner): What does the label say?
+* beat 1.5
+HANK (sheepish; look=notes): Other.
+* beat 1.0
+LENNY (plain; look=desk): There's one in this desk, you know.
+HANK (plain; look=desk): I've never opened it.
+LENNY (whisper; look=desk): Nobody has. Go on.
+* sfx creak
+HANK (plain; look=desk; act=lean): Rubber bands. Nine pens. Somebody's tooth. And...
+* beat 1.6
+HANK (alarm; look=partner): Lenny. It's a can opener.
+LENNY (alarm; look=partner; act=startle): The beans!
+HANK (excited; look=partner): The beans! Get the beans!
+LENNY (excited; look=cam): Close the drawer! Keep it safe! I'll get the beans!
+* sfx creak
+* beat 1.2
+LENNY (plain; look=partner): Why did I say close it.
+* sfx creak
+* beat 1.8
+HANK (plain; look=desk): It's gone.
+LENNY (whisper; look=desk): Is there anything where it was?
+HANK (tired; look=cam; hide): A key.
+* lights up

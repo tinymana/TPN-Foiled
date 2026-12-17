@@ -1,0 +1,67 @@
+kind: crap
+title: Conspiracy or Crap?
+topic: ice_ship
+basis: mixed
+memory: They switched places on Conspiracy or Crap. Lenny says everything happened, and he is right two times out of three.
+memory: Hank made up a story about a man who numbered the clouds. He is shy about it.
+gag: employment
+
+@photo ice art=ship stamp=record title="Patricia Lake, Canada" cap="60 feet. 1,000 tons. Built of ice, in a month." src="Wikipedia: Pykrete|https://en.wikipedia.org/wiki/Pykrete"
+@photo meat art=news stamp=record title="Kentucky, March 3, 1876" cap="Clear sky. Several minutes of meat." src="Wikipedia: Kentucky meat shower|https://en.wikipedia.org/wiki/Kentucky_meat_shower"
+@photo cloud art=file stamp=ours title="The Department of Clouds" cap="Highest number reached: 4,112"
+
+* sfx sting
+LENNY (excited; look=cam): Conspiracy or Crap! And tonight we've switched chairs!
+HANK (dry; look=cam): We have not switched chairs. I read them out. He decides.
+LENNY (whisper; look=cam): In my mind we switched chairs.
+HANK (proud; look=notes; act=glasses): Number one. In the Second World War, the British made plans for an aircraft carrier built out of ice and wood pulp.
+LENNY (firm; look=partner): Happened.
+* beat 0.9
+HANK (plain; look=partner): You didn't think about it.
+LENNY (proud; look=cam): Didn't feel the need.
+* sfx ding
+HANK (tired; look=screen; show=ice): It happened. Ice doesn't cost much, and you can patch it with water. To try out the idea, they built a small one, on a lake in Canada. Sixty feet long. A thousand tons. In a month.
+LENNY (alarm; look=partner): And then summer came!
+HANK (warm; look=partner): That's the thing. It took more than a whole summer to melt.
+* beat 1.2
+LENNY (warm; look=cam): There's a family of ducks up there who still talk about that year.
+HANK (firm; look=notes; act=write): One to you. Number two. In March, 1876, in Bath County, Kentucky, it rained meat.
+LENNY (firm; look=partner): Happened.
+HANK (firm; look=partner; act=lean): Out of a clear blue sky?
+LENNY (firm; look=partner): Happened, Hank.
+* sfx ding
+HANK (tired; look=cam; act=facepalm): It happened.
+HANK (plain; look=screen; show=meat): It went on for several minutes. A woman named Mrs. Crouch was out in her yard, making soap.
+LENNY (whisper; look=partner): What did people do?
+HANK (dry; look=notes): Two men tasted it.
+* beat 1.8
+LENNY (plain; look=partner): Off the ground?
+HANK (plain; look=partner): They wanted to know what it was.
+LENNY (plain; look=partner): And?
+HANK (dry; look=notes): They said mutton. Or possibly deer.
+LENNY (excited; look=partner): So where did it come from?
+HANK (plain; look=cam): Nobody ever proved it. But the best guess is vultures. A lot of them, flying over, who had just had a very big lunch. And then something startled them.
+* beat 2.0
+LENNY (whisper; look=partner): So what those two men tasted...
+HANK (firm; look=cam; hide): Number three!
+* beat 0.8
+HANK (proud; look=notes; show=cloud): Number three. In 1911, a small town in Ohio opened an office to give every cloud a number. They'd got to four thousand, one hundred and twelve when the wind picked up.
+LENNY (firm; look=cam): Happened.
+* sfx buzz
+HANK (excited; look=cam; act=gesture): Crap! I made it up! I made it up last night, in bed!
+* beat 1.6
+LENNY (warm; look=partner): You made something up?
+HANK (sheepish; look=notes): It's only a small one.
+LENNY (warm; look=partner): When the wind picked up. Hank, that's lovely.
+HANK (plain; look=partner): You think so?
+LENNY (plain; look=partner; act=lean): What happened to the man who did the counting?
+* beat 1.3
+HANK (warm; look=up): I thought he might have retired to a place with fog. So he'd only need the one.
+* beat 1.5
+LENNY (whisper; look=cam; act=camlean): He's started, folks.
+HANK (firm; look=cam; act=glasses): Final score, two out of three. What's your system?
+LENNY (proud; look=cam): I say everything happened.
+HANK (plain; look=partner): That can't work.
+LENNY (plain; look=partner): What did you get last time?
+* beat 1.4
+HANK (dry; look=cam; hide): Good night.

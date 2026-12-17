@@ -1,0 +1,18 @@
+kind: closing
+title: Closing remarks
+basis: ours
+gag: gary, employment, yeti
+
+LENNY (firm; look=cam): That's our time, truth seekers. Check your locks. Count your spoons.
+HANK (dry; look=cam): And look at the stamps. The true ones tell you where we found it. The rest is Lenny.
+LENNY (whisper; look=cam; act=camlean): If you happen to see Gary, you didn't.
+HANK (plain; look=partner): I've never seen Gary.
+LENNY (proud; look=partner): He's that good.
+* beat 1.0
+HANK (tired; look=notes): Well. I should be getting home.
+LENNY (plain; look=partner): Where is that, Hank?
+* beat 1.6
+HANK (plain; look=up): Up.
+* beat 1.4
+LENNY (warm; look=cam): Question everything.
+HANK (warm; look=cam): Especially us.

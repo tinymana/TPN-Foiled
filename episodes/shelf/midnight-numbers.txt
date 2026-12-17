@@ -1,0 +1,56 @@
+kind: midnight
+title: The Midnight Files
+topic: numbers_stations
+basis: mixed
+memory: For about thirty years a calm voice read out numbers on shortwave radio. Nobody has ever confirmed who she was talking to.
+memory: Hank would have liked the job of reading out numbers in the night.
+gag: employment
+open: Who was the last person still listening to the numbers?
+
+@photo radio art=radio stamp=record title="The Lincolnshire Poacher" cap="On the air from the 1970s until July 2008" src="Wikipedia: Lincolnshire Poacher (numbers station)|https://en.wikipedia.org/wiki/Lincolnshire_Poacher_(numbers_station)"
+@photo who art=eye stamp=claim title="Who was it for?" cap="Believed to be British intelligence. Never confirmed." src="Wikipedia: Lincolnshire Poacher (numbers station)|https://en.wikipedia.org/wiki/Lincolnshire_Poacher_(numbers_station)"
+
+* lights low
+* sfx static
+LENNY (whisper; look=cam; act=camlean): It's late. You're turning the dial on an old shortwave radio. Hiss. More hiss. And then, very faint, a tune.
+HANK (whisper; look=partner): What kind of tune?
+LENNY (whisper; look=partner): A folk song. A jolly one. Only a few bars of it, around and around.
+HANK (whisper; look=cam): That isn't so bad.
+LENNY (whisper; look=cam): And then it stops. And a woman starts reading you numbers.
+* beat 1.8
+HANK (whisper; look=partner; act=lean): Which numbers?
+LENNY (whisper; look=screen; show=radio): Five at a time. She's English. She's very calm. And on every fifth one, her voice goes up.
+HANK (whisper; look=notes): Zero. Two. Five. Eight. Eight?
+* beat 1.4
+LENNY (alarm; look=partner; act=startle): Don't do her voice!
+HANK (whisper; look=partner): You described it. I was following along.
+HANK (plain; look=cam; act=glasses): They named her station after the song. The Lincolnshire Poacher. She was on the air from the seventies until the summer of 2008. Several times a day. Seven days a week.
+LENNY (whisper; look=cam): No name. No weather. No coming up after the break.
+HANK (plain; look=screen; show=who): People think it was for spies. You sit in a room a long way from home, with a radio and a pencil, and you write down what she says. It's believed to have been British intelligence. Nobody has ever confirmed it.
+LENNY (whisper; look=partner): Did anyone ask them?
+HANK (dry; look=partner): I expect they said, what numbers.
+* beat 1.2
+LENNY (whisper; look=cam): Think about it, though. The whole world could hear that message. Truck drivers. Fishermen. Some kid with a wire out of his window. And it was only ever for one person.
+HANK (whisper; look=notes): He'd be the only one listening who didn't think it was strange.
+* beat 1.8
+HANK (warm; look=notes): I'd have been good at that.
+LENNY (whisper; look=partner): At spying?
+HANK (plain; look=partner): No. At the numbers.
+* beat 1.0
+HANK (warm; look=cam): You come in. You read them out, nice and clear. Nobody argues with you. You go home.
+LENNY (whisper; look=partner; act=lean): Hank. She was a recording.
+* beat 2.2
+HANK (plain; look=notes): I know she was.
+LENNY (warm; look=partner): But?
+HANK (warm; look=notes): But I'd have said good night to her. On the way out.
+* beat 1.6
+LENNY (whisper; look=cam; act=camlean): And then one day in July, the tune didn't come on.
+HANK (whisper; look=cam): No.
+LENNY (whisper; look=partner): So who didn't get told, Hank? Who's still sitting there, with the pencil?
+* sfx static
+* beat 2.0
+HANK (whisper; look=under): Lenny, did you leave the radio on?
+LENNY (whisper; look=partner): We don't own a radio.
+* beat 2.0
+* lights up
+HANK (firm; look=notes; act=write; hide): What was the fifth number?

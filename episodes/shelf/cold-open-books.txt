@@ -1,0 +1,15 @@
+kind: cold_open
+title: The books
+basis: ours
+gag: employment
+
+LENNY (plain; look=partner): Hank, what do you actually do here?
+HANK (plain; look=notes): I keep the books.
+LENNY (plain; look=partner): How many have we got?
+* beat 1.2
+HANK (plain; look=desk): One.
+LENNY (firm; look=partner): What's it about?
+HANK (dry; look=notes): Mostly foil.
+* beat 1.2
+LENNY (whisper; look=cam; act=camlean): I haven't told him there's a second book.
+HANK (tired; look=cam): I'm sitting on it.

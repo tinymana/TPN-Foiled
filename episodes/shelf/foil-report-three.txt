@@ -1,0 +1,47 @@
+kind: foil_report
+title: The Foil Report
+basis: ours
+memory: All hold music is live, and it is one band. They are also on hold.
+memory: An escalator broke down and was demoted to stairs.
+gag: gary, phone
+
+@photo cart art=aisles stamp=ours title="Cart number 9" cap="Three good wheels and one opinion"
+@photo hold art=phone stamp=ours title="Please stay on the line" cap="The saxophone player has a family"
+@photo stairs art=lift stamp=ours title="Escalator, ground floor" cap="Now stairs. Same pay."
+@photo vane art=house stamp=ours title="Weather vane" cap="Pointing since Thursday"
+@memo coupon art=letter stamp=ours title="SAVE 40 CENTS" body="Good on any soup.||Expired: a long time ago.|Still hopeful."
+
+LENNY (proud; look=cam): The Foil Report! All the news that slid behind the refrigerator.
+HANK (plain; look=cam; act=glasses): Everything you're about to hear came out of Lenny. Please look at the stamps.
+LENNY (excited; look=screen; show=cart): Our top story! The shopping cart with the bad wheel. There's one at every store. And it's always the one you get.
+HANK (plain; look=partner): They wear out.
+LENNY (whisper; look=cam; act=camlean): It only pulls left, Hank. What's on the left?
+* beat 0.9
+HANK (plain; look=notes): Cereal.
+LENNY (firm; look=partner): It's not broken. It's on commission.
+* beat 0.8
+LENNY (excited; look=cam; show=hold): Telephones! I can now reveal that all hold music is live. It's one band. They're in a basement in the middle of the country.
+HANK (tired; look=partner): It's a recording.
+LENNY (firm; look=partner): Then why does it stop when somebody picks up?
+* beat 1.0
+HANK (plain; look=phone): That's when you'd want it to stop.
+LENNY (whisper; look=cam): They've been playing since 1988, and they think it's for a wedding.
+* beat 1.0
+HANK (dry; look=cam): Labor news.
+LENNY (warm; look=screen; show=stairs): Sad story out of the mall tonight. The escalator broke down. And by lunchtime, they'd made it stairs.
+HANK (plain; look=partner): It was always stairs.
+LENNY (firm; look=partner): It was stairs with prospects, Hank!
+* beat 1.2
+HANK (plain; look=notes): I was a senior bookkeeper once.
+LENNY (warm; look=partner): I know you were.
+* beat 0.9
+LENNY (excited; look=cam; show=coupon): Money! I found a coupon in my good coat. Forty cents off any soup. It's expired.
+HANK (tired; look=partner): So throw it out.
+LENNY (firm; look=partner): The soup didn't expire! I checked! The soup's good until next March! So who gave up first?
+HANK (dry; look=cam): Weather.
+LENNY (whisper; look=screen; show=vane): There's a weather vane across the street from my place. It's a rooster. Since Thursday it's been pointing straight at my kitchen.
+HANK (plain; look=partner): Then the wind's from the west.
+LENNY (alarm; look=partner): The wind knows where I live?
+* beat 1.3
+HANK (tired; look=cam; hide): That was The Foil Report. Please stay on the line.
+LENNY (whisper; look=cam; act=camlean): And clap, at the end. They never get clapped.

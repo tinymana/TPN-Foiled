@@ -1,0 +1,44 @@
+kind: big_if_true
+title: Big If True
+topic: fifth_dentist
+basis: ours
+memory: Four out of five dentists agree. Hank is on the side of the fifth one.
+gag: yeti, employment
+
+@memo five art=list stamp=ours title="DENTISTS, 5" body="1. Agrees.|2. Agrees.|3. Agrees.|4. Agrees.|5. Has some questions."
+@photo chair art=door stamp=ours title="The fifth office" cap="The light's on. The phone's off."
+
+LENNY (excited; look=cam): Big If True! One claim, two hosts, no training!
+LENNY (firm; look=screen; show=five): Here it is. Four out of five dentists recommend it. You've heard that your whole life. So I ask you. What happened to the fifth dentist?
+HANK (plain; look=partner): Nothing happened to him. He didn't recommend it.
+LENNY (whisper; look=partner): Recommend what?
+* beat 0.9
+HANK (plain; look=notes): Toothpaste. Gum. Whatever it was.
+LENNY (alarm; look=partner): So it's every time! It's a different product, and it's always the one guy!
+HANK (dry; look=partner): It's a different five dentists.
+LENNY (firm; look=partner): Is it? Have you met them?
+* beat 1.2
+HANK (plain; look=cam): I haven't met them.
+LENNY (excited; look=cam): So picture it. A room. Five chairs. Somebody holds up a toothbrush. Four hands go up like that. And then they all turn around and look at him.
+HANK (plain; look=notes): What does he say?
+LENNY (proud; look=cam): Nothing! He's holding out! What does he know about toothbrushes?
+* beat 1.0
+HANK (firm; look=partner; act=glasses): Maybe he only wanted to see the figures.
+LENNY (plain; look=partner): What?
+HANK (firm; look=partner): Maybe he asked a perfectly reasonable question. How many people did you test? Who paid for it? And they all sighed at him.
+* beat 1.3
+LENNY (plain; look=partner): Hank.
+HANK (firm; look=cam; act=gesture): And they wrote down four out of five! They could have put, one of them raised a good point! But no! He's just the fifth one now! He goes home, and he eats his dinner, and he's right, and nobody calls!
+* beat 2.0
+LENNY (warm; look=partner): How long have you been the fifth dentist?
+HANK (sheepish; look=notes): Since school.
+* beat 1.4
+LENNY (firm; look=cam; show=chair): Well, I think he's a hero. I'd go to him.
+HANK (plain; look=partner): You would?
+LENNY (proud; look=partner): Every time. The other four would tell me my teeth were fine.
+* beat 1.0
+HANK (plain; look=partner; act=lean): Lenny, when did you last see a dentist?
+LENNY (alarm; look=door): They know my name there!
+* beat 1.2
+HANK (firm; look=cam; hide): Is it big? No. Is it true? Not as such. Go and see a dentist.
+LENNY (whisper; look=cam; act=camlean): Ask for the fifth one.

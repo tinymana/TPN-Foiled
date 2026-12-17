@@ -1,0 +1,15 @@
+kind: cold_open
+title: The fan
+basis: ours
+gag: yeti
+
+LENNY (plain; look=partner): Aren't you cold, Hank?
+HANK (plain; look=notes): No.
+LENNY (firm; look=partner): I can see my breath.
+HANK (dry; look=notes): It's fresh.
+* beat 1.0
+LENNY (alarm; look=partner): You've got a fan on.
+HANK (firm; look=partner): That's for the paperwork.
+* beat 1.3
+LENNY (whisper; look=cam; act=camlean): He's put his slippers in the icebox.
+HANK (tired; look=cam): They were warm.

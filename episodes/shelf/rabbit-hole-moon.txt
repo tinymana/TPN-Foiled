@@ -1,0 +1,86 @@
+kind: rabbit_hole
+title: The Beavers of the Moon
+topic: great_moon_hoax
+basis: mixed
+memory: In 1835 a New York newspaper reported bat-men on the moon. It admitted making it up and never took it back.
+memory: Lenny considers the moon beavers legally still there.
+gag: yeti, watches
+disagreement: Whether something that was never retracted is still true.
+
+@photo sun art=news stamp=record title="The Sun, New York, 1835" cap="Six articles, starting August 25" src="Wikipedia: Great Moon Hoax|https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+@photo moon art=moon stamp=record title="The moon, as reported" cap="Bison. Unicorns. Beavers on two legs." src="Boing Boing, quoting Wikipedia|https://boingboing.net/2026/06/22/post-great-moon-hoax.html/amp"
+@photo folk art=eye stamp=record title="The residents, as reported" cap="Copper-colored hair. Wings like a bat." src="Houston Museum of Natural Science|https://blog.hmns.org/2019/06/the-real-moon-hoax-that-you-havent-heard-of/"
+@photo yale art=door stamp=claim title="Visitors from Yale" cap="Said to have come to see the original papers" src="HISTORY|https://www.history.com/this-day-in-history/the-great-moon-hoax"
+@photo locke art=author stamp=claim title="Richard Adams Locke" cap="A reporter. Widely thought to have written it." src="Clements Library, University of Michigan|https://clements.umich.edu/publication/the-heavens/life-on-the-moon/"
+@memo admit art=letter stamp=record title="SEPTEMBER 16, 1835" body="The Sun says the stories were made up.||Retracted: no." foot="Our summary" src="Wikipedia: Great Moon Hoax|https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+
+* sfx sting
+LENNY (whisper; look=cam; act=camlean): Tonight, The Rabbit Hole goes up.
+HANK (tired; look=cam): Holes go down.
+LENNY (firm; look=partner): Not if you dig from the ceiling.
+* beat 0.9
+LENNY (excited; look=cam; show=sun): New York, 1835! A newspaper called The Sun prints the biggest story there has ever been. There is life on the moon!
+HANK (plain; look=notes; act=glasses): The newspaper's real. The date's real. It ran for six articles.
+LENNY (alarm; look=partner): Six! You don't get six articles out of nothing!
+HANK (dry; look=cam): You got an hour out of a spoon.
+LENNY (firm; look=cam): They said a great astronomer had built a great telescope and pointed it up there. Sir John Herschel!
+HANK (plain; look=partner): He was a real astronomer. He was also in South Africa. Nobody had mentioned it to him.
+* beat 1.0
+LENNY (whisper; look=partner): So the one man who could say it wasn't true was at the far end of a boat.
+HANK (plain; look=partner): That's right.
+LENNY (warm; look=cam): You have to admire the planning.
+LENNY (excited; look=partner; show=moon): Tell them what was up there, Hank. Go on. Use the list.
+HANK (tired; look=notes): Bison.
+LENNY (proud; look=cam): Moon bison.
+HANK (tired; look=notes): Goats with one horn. Small zebras. Unicorns.
+LENNY (plain; look=partner): Are the unicorns separate from the goats?
+* beat 0.9
+HANK (plain; look=notes): They're listed separately.
+LENNY (firm; look=cam): Then somebody checked.
+HANK (plain; look=screen): And beavers. With no tails. Walking about on two legs.
+* beat 1.4
+LENNY (whisper; look=partner; act=lean): Where were they going?
+HANK (dry; look=partner): The article doesn't get into that.
+LENNY (firm; look=cam): No tail. On his hind legs. That's not a beaver, Hank. That's a short man with a hobby.
+* beat 1.0
+HANK (plain; look=screen; show=folk): And then, the people. They had wings, like a bat. And they were covered in hair.
+LENNY (plain; look=partner): Covered.
+HANK (firm; look=partner): Copper-colored hair. It's a completely different color.
+LENNY (plain; look=partner): I didn't say a word.
+HANK (firm; look=cam): I heard you not saying it.
+* beat 1.2
+LENNY (excited; look=cam): And they built temples!
+HANK (warm; look=notes): I'll be honest, I liked that part. You hardly ever read about a big hairy fella who builds something. Usually he's just walking away from a camera.
+* beat 1.7
+LENNY (warm; look=partner): You've read this more than once.
+HANK (sheepish; look=notes; act=turn): It was a long bus ride.
+LENNY (excited; look=cam; show=yale): And everybody believed it! The story goes that some professors came down from Yale, to see the original papers!
+HANK (plain; look=partner): It would have been a short visit. There weren't any.
+LENNY (warm; look=cam): I've gone a long way for a piece of paper that wasn't there. You buy yourself a sandwich, and you go home.
+HANK (plain; look=screen; show=locke; act=glasses): The articles were signed by a Doctor Andrew Grant. There was no Doctor Grant. Most people think it was a reporter at the paper. Richard Adams Locke.
+LENNY (whisper; look=cam; act=camlean): A man named Locke. With something to hide.
+HANK (dry; look=partner): It's only his name, Lenny.
+LENNY (whisper; look=partner): It's always only their name.
+* beat 1.0
+HANK (plain; look=screen; show=admit): In the middle of September, the paper admitted it. They'd made the whole thing up.
+LENNY (alarm; look=partner): So they took it back!
+HANK (plain; look=partner): No. That's the strange part. They admitted it, and they never retracted it.
+* beat 1.2
+LENNY (whisper; look=partner): So it still counts.
+HANK (firm; look=partner; act=gesture): It does not still count!
+LENNY (excited; look=cam): Nobody has filled in the form, truth seekers! On paper, there are still beavers up there!
+HANK (tired; look=cam; act=facepalm): On paper there are unicorns.
+LENNY (plain; look=partner): Were people angry, when they found out?
+HANK (plain; look=notes): Not very. Mostly they seem to have enjoyed it.
+* beat 1.3
+LENNY (plain; look=partner): They found out that two fellas had sat at a desk and made it all up. And they'd had a nice time anyway.
+HANK (plain; look=partner): One fella. But yes.
+* beat 2.0
+LENNY (whisper; look=under): I don't know why that bothers me.
+HANK (firm; look=cam): Conclusions.
+LENNY (proud; look=cam): My conclusion. They were real, they saw what was in the newspaper, and they moved out. That's how the moon got new management.
+HANK (firm; look=cam): My conclusion. A man put a respectable name on a ridiculous story, and it sold newspapers. Nobody ever lived on the moon.
+LENNY (plain; look=partner): Not even the beavers?
+HANK (dry; look=cam; hide): There were no beavers.
+* beat 1.6
+HANK (warm; look=up): I hope they found somewhere.

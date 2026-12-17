@@ -1,0 +1,59 @@
+kind: declassified
+title: Declassified
+topic: greenbrier
+basis: record
+memory: For thirty years there was a secret bunker for Congress under a hotel. The staff pretended to be television repairmen.
+memory: Neither host knows what is above the bunker. Hank has always assumed a parking lot.
+gag: door, employment
+open: What is directly above the bunker?
+
+@photo hotel art=hotel stamp=record title="The Greenbrier, West Virginia" cap="A grand hotel. With something underneath." src="Wikipedia: Project Greek Island|https://en.wikipedia.org/wiki/Project_Greek_Island"
+@photo blast art=door stamp=record title="One of the doors" cap="25 tons" src="HISTORY|https://www.history.com/articles/inside-the-governments-top-secret-doomsday-hideouts"
+@photo repair art=dish stamp=record title="Forsythe Associates" cap="Television repair, officially" src="National Museum of Nuclear Science & History|https://ahf.nuclearmuseum.org/ahf/history/greenbrier-bunker/"
+@photo beans art=can stamp=ours title="Our bunker, for comparison" cap="Beans. Just beans."
+
+LENNY (whisper; look=cam; act=camlean): Declassified. Tonight it's about a bunker. A proper one.
+HANK (dry; look=partner): I didn't know we were the other kind.
+HANK (plain; look=cam; act=glasses): This is all on the record. For about thirty years, the United States kept a secret shelter, big enough for the whole of Congress. It was underneath a hotel.
+LENNY (alarm; look=partner): Under it?
+HANK (plain; look=screen; show=hotel): The Greenbrier, in West Virginia. People were up there on vacation the entire time.
+LENNY (whisper; look=cam): They hid it under a good mood.
+* beat 0.9
+HANK (plain; look=screen; show=blast): One of the doors weighed twenty-five tons.
+LENNY (plain; look=door): Ours you have to lift a bit.
+HANK (dry; look=partner): Ours has a coat hook on it.
+LENNY (firm; look=partner): Who looked after the place?
+HANK (warm; look=screen; show=repair): This is the part I like. A dozen or so government workers, undercover. Everybody at the hotel thought they were there to repair the televisions.
+* beat 1.3
+LENNY (whisper; look=partner; act=lean): And did they?
+HANK (warm; look=partner): Yes! One of them explained it later. It took up fifteen or twenty percent of their time. The rest was the end of the world.
+LENNY (warm; look=cam): So your picture goes fuzzy. You call downstairs. And a man comes up from the last room on earth, and jiggles the cable.
+HANK (plain; look=cam): And says have a pleasant stay.
+* beat 1.2
+LENNY (firm; look=partner): And nobody noticed?
+HANK (plain; look=notes; act=write): The men who built it did wonder about one thing. They couldn't understand why it needed so many urinals.
+LENNY (proud; look=cam; act=point): There it is! You can hide a door. You can hide a Congress. You cannot hide plumbing.
+HANK (plain; look=notes): I've underlined that.
+LENNY (excited; look=partner): What did they have to eat?
+HANK (plain; look=notes): Six months of food. And they kept swapping it out, so it was always fresh.
+* beat 1.0
+LENNY (plain; look=screen; show=beans): Always fresh.
+HANK (tired; look=cam): Must be nice.
+HANK (plain; look=cam; hide): In 1992, a newspaper printed the story. And a secret bunker that's in the newspaper isn't much good, so they shut it down.
+LENNY (whisper; look=partner): How many times did they need it?
+HANK (plain; look=partner): For what it was built for? Never.
+* beat 1.6
+LENNY (warm; look=cam): Thirty years. Sitting quietly underneath a party, hoping nobody ever needs you.
+HANK (warm; look=notes): And fixing the televisions.
+* beat 1.4
+LENNY (plain; look=partner): What is it now?
+HANK (dry; look=partner): You can take a tour.
+LENNY (alarm; look=partner; act=startle): They let people walk in?
+HANK (plain; look=partner): They're encouraged to.
+* beat 1.0
+LENNY (whisper; look=up): Hank. What's above us?
+HANK (plain; look=up): I've always assumed a parking lot.
+* sfx creak
+* beat 1.8
+LENNY (whisper; look=up): Does that sound like parking to you?
+HANK (whisper; look=up): That sounded like a piano.
