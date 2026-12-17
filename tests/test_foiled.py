@@ -109,6 +109,10 @@ class OnAir(unittest.TestCase):
         s.assertEqual(kinds[:16], [x["kind"] for x in ALL["pilot"]]); s.assertEqual(kinds[16], "bumper"); s.assertGreater(kinds.count("bumper"), 4)
         s.assertTrue(s.post("/api/pulse", {"air": air, "fps": 30, "level": .1, "audio": "running", "t": 1, "dur": 9})["cmd"] > 1); st = s.get("/api/state"); s.assertTrue(st["live"]); s.assertEqual(st["warn"], []); s.assertTrue(st["memory"]["memory"])
         s.post("/api/do", {"what": "cam", "cam": 6}); s.assertEqual(s.post("/api/pulse", {})["cam"], 6); s.post("/api/do", {"what": "cam", "cam": None})
+    def test_zz_coming_back_after_another_show_starts_a_new_half_hour(s):
+        x = s.get("/api/next?after=")["segment"]; s.post("/api/aired", {"air": x["air"]}); server.PULSE["at"] = time.time() - 4000; k = []; a = ""
+        for i in range(3): y = s.get("/api/next?after=" + a)["segment"]; a = y["air"]; k.append(y["kind"]); s.post("/api/aired", {"air": a}); server.PULSE["at"] = time.time()
+        s.assertEqual(k, ["bumper", "cold_open", "opening"])
     def test_only_this_pc_can_press_buttons(s):
         for h in ({"Host": "evil.example"}, {"Origin": "https://evil.example"}):
             with s.assertRaises(urllib.error.HTTPError): s.post("/api/do", {"what": "skip"}, **h)

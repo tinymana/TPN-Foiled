@@ -60,6 +60,9 @@ def after(air):
     """The next thing to play. Never waits: if the next part isn't recorded yet, something that is goes out instead."""
     with LOCK:
         if air and (k := next((i for i, q in enumerate(QUEUE) if q["air"] == air), None)) is not None: QUEUE[:k + 1] = [q for q in QUEUE[:k] if q["air"].startswith("cue-")]          # something you asked for is never lost to a skip
+        if not air and NOW["air"]:                                                          # the page was just opened again
+            if PULSE["at"] and time.time() - PULSE["at"] > 600 and NOW["block"] > 1: QUEUE.clear()      # back on the air after another show: start with a cold open
+            elif QUEUE and QUEUE[0]["air"] == NOW["air"] and time.time() - NOW["at"] > 20: del QUEUE[0]
         if len(QUEUE) < 3: deal()
         if not QUEUE: return None
         if ready(QUEUE[0]["seg"]): return QUEUE[0]

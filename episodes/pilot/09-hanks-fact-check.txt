@@ -14,7 +14,7 @@ HANK (proud; look=cam; act=glasses; show=list): Good evening. This is Hank's Fac
 LENNY (plain; look=partner): He has a little jingle for it.
 HANK (firm; look=partner): I do not have a jingle.
 LENNY (whisper; look=cam): He hums it.
-HANK (firm; look=notes; act=write): Claim one. Lenny said pigeons are unpaid. Correction. Pigeon G.I. Joe was looked after by the United States Army, and lived to the age of eighteen.
+HANK (firm; look=notes; act=write): Claim one. Lenny said pigeons are unpaid. Correction. Pigeon G.I. Joe served in the United States Army, and lived to the age of eighteen.
 LENNY (alarm; look=partner; show=medal): They paid him in years?
 HANK (tired): They paid him in corn.
 LENNY (firm; look=cam): Eighteen years of corn! That's a pension! Folks, the pigeons have a union!
