@@ -44,7 +44,7 @@ def want():
     for s in segs:
         for l in s["lines"]:
             if spoken(l) and (n := voice.name(l)) not in seen: seen.add(n); L.append(l)
-    booth.want(L)
+    kept = {r["id"] for r in mem.segments()}; booth.want(L, {voice.name(l) for q in QUEUE if q["seg"].get("id") not in kept for l in q["seg"]["lines"] if spoken(l)})
 
 
 def give(item):
@@ -97,15 +97,16 @@ def command(a): DESK["cmd"] += 1; DESK["act"] = a
 def unseen(): return sum(schedule.length(r["body"], dur) for r in mem.segments() if not r["aired"] and ready(r["body"])) / 60
 
 
+BROKEN = {}                        # kind -> when its last scripts came back cut short
 def write_one(req=None):
-    kinds = [k for k in writer.SIZE]
+    kinds = [k for k in writer.SIZE if sum(time.time() - x < 86400 for x in BROKEN.get(k, ())) < 2]          # two in a day is enough: every try costs money
     if req:
         kind, topic = req["kind"], req["topic"]; real = next((t for t in writer.real_subjects() if t["wiki"].lower() == topic.lower()), None) or ({"topic": re.sub(r"\W+", "_", topic.lower()), "wiki": topic} if req["what"] == "real" else None); job = (kind, "" if real else topic, real, [])
     else: job = writer.choose(mem, S, random.Random(), kinds)
     if not job: return False
     k, seed, real, mail = job; writer.STATE["doing"] = f"Writing {script.KINDS[k]}" + (f": {real['wiki']}" if real else f": {seed}" if seed else "")
     try: seg = writer.write(S, mem, k, seed, real, mail)
-    except (script.Bad, ValueError, KeyError, StopIteration) as e: mem.say(f"Threw out a script for {script.KINDS[k]}. {e}"); seg = None
+    except (script.Bad, ValueError, KeyError, StopIteration) as e: mem.say(f"Threw out a script for {script.KINDS[k]}. {e}"); seg = None; "cut short" in str(e) and BROKEN.setdefault(k, []).append(time.time())
     if seg:
         mem.add(seg, "claude"); mem.spent(0, 1); mem.say(f"New segment: {script.KINDS[k]}, {seg['title']}"); want()
         for m in mail: mem.do("UPDATE mail SET status='used', segment=? WHERE n=?", seg["id"], m["n"])
@@ -134,7 +135,7 @@ def writing_loop():
             if req:
                 r = dict(req[0]); seg = write_one(r); mem.do("UPDATE requests SET status=? WHERE n=?", "made" if seg else "failed", r["n"])
                 if seg: insert(seg)
-            elif mem.spent()[1] < S["new_segments_per_day"] and unseen() + (0 if SILENT or not booth.q else 10) < S["buffer_minutes"]: write_one()
+            elif mem.spent()[1] < S["new_segments_per_day"] and (SILENT or len(booth.q) < 60) and unseen() + (0 if SILENT or not booth.q else 10) < S["buffer_minutes"]: write_one()
             writer.STATE["note"] = ""
         except writer.Broke as e: writer.STATE["note"] = str(e); wait = 600
         except Exception as e: writer.STATE["note"] = str(e)[:200]; mem.say(f"The writers' room stopped for a minute. {str(e)[:160]}"); wait = 120
