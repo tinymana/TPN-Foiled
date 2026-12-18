@@ -10,6 +10,7 @@ It writes, records, directs and airs itself, half an hour at a time.
 | `studio/` | The live 3D show: bunker, puppets, cameras, evidence, graphics |
 | `show/` | Runs on the streaming PC: schedule, memory, writers' room, voices, producer's dashboard |
 | `show/bible/` | Who Lenny and Hank are, and the rules of the show |
+| `index.html`, `site/` | The website. `tools/site.py` fills its guessing game and source list from the scripts |
 | `settings.json` | Block length, buffer, budget |
 | `docs/` | How the parts fit together, and where every asset came from |
 

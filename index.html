@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOILED! with Lenny Leek and Hank Doubt</title><meta name="description" content="Two puppets, one bunker. Lenny believes all of it. Hank has kept the receipts. A conspiracy comedy on The Puppet Network.">
+<meta property="og:title" content="FOILED!"><meta property="og:description" content="Question everything. Especially us."><meta property="og:image" content="https://tinymana.github.io/TPN-Foiled/site/share.jpg"><meta name="theme-color" content="#121415">
+<link rel="icon" href="site/icon.png"><link rel="preload" as="font" type="font/woff2" href="studio/fonts/barlow-condensed-latin-700-normal.woff2" crossorigin><link rel="preload" as="image" href="site/bunker.webp"><link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#game">Skip to the evidence</a>
+<header><a class="logo" href="./"><img src="studio/assets/logo.webp" width="1600" height="533" alt="FOILED!"></a>
+  <nav aria-label="Sections"><a href="#game">Real or not?</a><a href="#hosts">The hosts</a><a href="#show">On the show</a><a href="#sources">Sources</a></nav>
+  <label class="sw"><span class="sr">Other TPN channels</span><select id="channels"><option value="">TPN channels</option></select></label></header>
+<main>
+  <section id="hero"><img src="site/bunker.webp" width="1672" height="941" alt="Lenny Leek, an orange puppet in a foil hat, and Hank Doubt, a very large furry puppet in glasses, at a desk in a bunker">
+    <div><h1>Question everything. Especially us.</h1><p>Two puppets broadcast from a bunker. One of them believes all of it. The other one came about a bookkeeping job.</p><p class="row"><a class="btn" href="https://www.youtube.com/@watchtpn/live">Watch on YouTube</a><a class="btn line" href="studio/?demo">See a sample show</a></p></div></section>
+
+  <section id="game"><div class="say"><h2>Real or not?</h2><p>All of this has been on the desk. Some of it really happened, some of it nobody can prove, and some of it Lenny made out of a paper plate. Put a stamp on it.</p>
+      <p id="score" role="status"></p><p id="quip" aria-live="polite"></p><button id="next" class="btn" hidden>Next piece</button></div>
+    <div id="desk"><figure id="card"><div id="pic"><img id="ph" width="800" height="600" alt=""><b id="mark" hidden></b></div><figcaption><h3 id="ti"></h3><p id="ca"></p><p id="so"></p></figcaption></figure>
+      <div id="stamps"><button data-s="record">On the record</button><button data-s="claim">Unverified</button><button data-s="ours">We made this up</button></div></div></section>
+
+  <section id="hosts"><article class="l"><img src="site/lenny.webp" width="880" height="941" loading="lazy" alt="Lenny Leek staring into the camera under a homemade foil hat"><h2>Lenny Leek</h2><p>The True Believer. He made the hat himself. He has a source called Gary, and he’s been banned from six neighborhood associations, which is impressive, because he only lives in one neighborhood.</p></article>
+    <article class="h"><img src="site/hank.webp" width="880" height="941" loading="lazy" alt="Hank Doubt adjusting his bow tie behind thick black glasses"><h2>Hank Doubt</h2><p>The Reluctant Skeptic. He answered an ad for a bookkeeper. He owns 47 identical watches, and he won’t discuss it. The fur’s from his grandfather’s side. The Greek side. He’d like to leave it there.</p></article></section>
+
+  <section id="show"><div class="top"><h2>On the show</h2><div class="pick" role="group" aria-label="Who explains it"><button data-w="lenny" aria-pressed="true">Lenny explains</button><button data-w="hank" aria-pressed="false">Hank explains</button></div></div><dl id="list"></dl></section>
+
+  <section id="sources"><h2>The parts that are true</h2><p>When something on the show is stamped “on the record” or “unverified,” this is where it came from. Everything else, we made up, and the stamp says so.</p><ul id="src"></ul></section>
+</main>
+<footer><p>FOILED! is comedy. Nobody should plan anything around it. No living person is the subject of any of it, and if you think you’re the squirrel, you’re not the squirrel.</p><p>A <a href="https://www.thepuppet.network">Puppet Network</a> show by Tiny Mana Studios. The voices and scripts are made with AI.</p></footer>
+<script src="site/site.js" type="module"></script>
+</body>
+</html>
